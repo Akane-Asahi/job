@@ -3,7 +3,7 @@
   "schema_version": 1,
   "name": "Job Radar — Regina · Toronto · Alberta",
   "created": "2026-11-23",
-  "last_run": "2026-12-12",
+  "last_run": "2026-12-13",
   "timezone": "America/Regina",
   "schedule": "Daily 06:40 America/Regina",
   "profile_summary": "UX/Product designer, 9 yrs (Software QA → UX/UI). Enterprise SaaS, loyalty/financial rules engines, POS/procurement, design systems, Figma + React/HTML/CSS. MSc HCI (University of Regina, thesis: AI-assisted search for students with dyslexia), graduating Dec 2027. Past: VFX rotoscoping lead + instructor, creative strategist/print.",
@@ -749,6 +749,39 @@
     ]
    },
    "notes": "8 new: Pontosense Product Designer (B2B SaaS + WCAG, Toronto), InnosysTech Senior UX Designer (Indeed, Toronto hybrid), remote-Canada UI/UX maternity cover, Beacon Software, 2 Randstad onsite contracts, Multi-Turf web designer, a citizen/PR-only remote freelance; thin day for Regina and Alberta."
+  },
+  {
+   "date": "2026-12-13",
+   "run_type": "daily",
+   "new": 7,
+   "seen_again": 58,
+   "closed_today": 0,
+   "active_by_region": {
+    "regina": 58,
+    "toronto": 177,
+    "alberta": 70
+   },
+   "new_by_region": {
+    "regina": 0,
+    "toronto": 4,
+    "alberta": 3
+   },
+   "ai_related_share_active": 0.384,
+   "coverage": {
+    "worked": [
+     "Indeed connector (17 searches across Regina, Saskatoon, Toronto, Calgary, Edmonton and remote; 3 new: Tee On/Clubhouse Golf UI/UX, NEO DIGITAL AI developer, Morgan AI developer; 9 existing Indeed jobs re-sighted)",
+     "Web search: UX/product/AI/conversational/accessibility/service design/co-op/graphic/AI dev queries per region plus tracked employers (Cohere, Wealthsimple, Jobber, Neo, SGI, SaskTel, SaskPower, FCC, U of R, GoA)",
+     "Pages fetched: Workopolis (UTSC), Randstad (3), Aquent, Teal (GoA), CareerBeacon (SaskIT, Cohere), JobLeads (Targeted Talent), IxDF (Robots & Pencils remote, conversational writer), builtin, City of Toronto, urcareers"
+    ],
+    "blocked_or_thin": [
+     "Indeed returned no Regina/Saskatoon UX or graphic roles; Calgary/Edmonton hits were mostly engineering/CAD",
+     "Many hits stale or closed: ODAIA product designer and Cohere Sr PD North (no longer accepting), Critical Mass Calgary lead UX (removed), Netomi Sr Conversation Designer (removed), City of Toronto accessibility QA (ended), Aquent concept designer (Sep 2026 start), Randstad intermediate UX (contract to Nov 2026), U of R RA posting (2024)",
+     "Several IxDF, Univeris Lever, Insight Global and Jobgether pages returned errors; Robots & Pencils Greenhouse page could not be fetched (re-sighted via IxDF copy)",
+     "Randstad pages show no posting date; 3 contract roles added with status unknown",
+     "Re-sightings of most existing jobs come from search results, not fresh page fetches"
+    ]
+   },
+   "notes": "7 new: Tee On UI/UX (POS SaaS, Kitchener), UTSC accessibility learning strategist (closes Jan 10), GoA remote service designer contract, 2 Randstad Toronto bank contracts, 2 Edmonton AI developer roles; thin day for Regina."
   }
  ],
  "market_signals": [
@@ -1423,8 +1456,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 13,
+   "last_seen": "2026-12-13",
+   "times_seen": 14,
    "status": "active",
    "categories": [
     "most_matched"
@@ -1517,6 +1550,11 @@
      "date": "2026-12-12",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -1583,8 +1621,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 17,
+   "last_seen": "2026-12-13",
+   "times_seen": 18,
    "status": "active",
    "categories": [
     "most_matched"
@@ -1701,6 +1739,11 @@
      "date": "2026-12-12",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -1720,8 +1763,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
-   "times_seen": 13,
+   "last_seen": "2026-12-13",
+   "times_seen": 14,
    "status": "active",
    "categories": [
     "student_track"
@@ -1818,6 +1861,11 @@
      "date": "2026-12-11",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -1837,8 +1885,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 12,
+   "last_seen": "2026-12-13",
+   "times_seen": 13,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -1917,6 +1965,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -2079,8 +2132,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 11,
+   "last_seen": "2026-12-13",
+   "times_seen": 12,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -2154,6 +2207,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -2480,8 +2538,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 19,
+   "last_seen": "2026-12-13",
+   "times_seen": 20,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -2605,6 +2663,11 @@
      "date": "2026-12-12",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -2678,8 +2741,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 17,
+   "last_seen": "2026-12-13",
+   "times_seen": 18,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -2791,6 +2854,11 @@
      "date": "2026-12-12",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -2810,8 +2878,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 14,
+   "last_seen": "2026-12-13",
+   "times_seen": 15,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -2914,6 +2982,11 @@
      "date": "2026-12-12",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -2979,8 +3052,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 17,
+   "last_seen": "2026-12-13",
+   "times_seen": 18,
    "status": "active",
    "categories": [
     "most_matched"
@@ -3099,6 +3172,11 @@
      "date": "2026-12-12",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -3206,8 +3284,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 19,
+   "last_seen": "2026-12-13",
+   "times_seen": 20,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -3332,6 +3410,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -3683,8 +3766,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 12,
+   "last_seen": "2026-12-13",
+   "times_seen": 13,
    "status": "active",
    "categories": [],
    "match_score": 75,
@@ -3766,6 +3849,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -4762,8 +4850,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 18,
+   "last_seen": "2026-12-13",
+   "times_seen": 19,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -4888,6 +4976,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -5044,8 +5137,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 11,
+   "last_seen": "2026-12-13",
+   "times_seen": 12,
    "status": "active",
    "categories": [
     "most_matched",
@@ -5127,6 +5220,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -5851,8 +5949,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 17,
+   "last_seen": "2026-12-13",
+   "times_seen": 18,
    "status": "active",
    "categories": [
     "grad_2027_pipeline",
@@ -5957,6 +6055,11 @@
      "date": "2026-12-12",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -5976,8 +6079,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-11",
-   "times_seen": 10,
+   "last_seen": "2026-12-13",
+   "times_seen": 11,
    "status": "active",
    "categories": [
     "most_matched",
@@ -6047,6 +6150,11 @@
      "date": "2026-12-11",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -6066,8 +6174,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-07",
-   "times_seen": 7,
+   "last_seen": "2026-12-13",
+   "times_seen": 8,
    "status": "active",
    "categories": [
     "most_matched",
@@ -6122,6 +6230,11 @@
      "date": "2026-12-07",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -6141,8 +6254,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-06",
-   "times_seen": 10,
+   "last_seen": "2026-12-13",
+   "times_seen": 11,
    "status": "active",
    "categories": [
     "watchlist"
@@ -6207,6 +6320,11 @@
     },
     {
      "date": "2026-12-06",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -6674,8 +6792,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 18,
+   "last_seen": "2026-12-13",
+   "times_seen": 19,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -6785,6 +6903,11 @@
      "date": "2026-12-12",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -6804,8 +6927,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 17,
+   "last_seen": "2026-12-13",
+   "times_seen": 18,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -6907,6 +7030,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -7238,8 +7366,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
-   "times_seen": 5,
+   "last_seen": "2026-12-13",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "most_matched",
@@ -7287,6 +7415,11 @@
      "date": "2026-12-07",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -7306,8 +7439,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-02",
-   "times_seen": 4,
+   "last_seen": "2026-12-13",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "most_matched",
@@ -7350,6 +7483,11 @@
      "date": "2026-12-02",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -7369,8 +7507,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-06",
-   "times_seen": 5,
+   "last_seen": "2026-12-13",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "most_matched",
@@ -7418,6 +7556,11 @@
      "date": "2026-12-06",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -7437,8 +7580,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-06",
-   "times_seen": 4,
+   "last_seen": "2026-12-13",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -7479,6 +7622,11 @@
      "date": "2026-12-06",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -7498,8 +7646,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-09",
-   "times_seen": 6,
+   "last_seen": "2026-12-13",
+   "times_seen": 7,
    "status": "active",
    "categories": [
     "most_matched",
@@ -7551,6 +7699,11 @@
      "date": "2026-12-09",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -7570,8 +7723,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
-   "times_seen": 4,
+   "last_seen": "2026-12-13",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -7613,6 +7766,11 @@
      "date": "2026-12-07",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -7632,8 +7790,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-25",
-   "times_seen": 2,
+   "last_seen": "2026-12-13",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -7662,6 +7820,11 @@
     },
     {
      "date": "2026-11-25",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -8951,8 +9114,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-12",
-   "times_seen": 18,
+   "last_seen": "2026-12-13",
+   "times_seen": 19,
    "status": "active",
    "categories": [
     "student_track"
@@ -9057,6 +9220,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -9276,8 +9444,8 @@
    "posted_date": "2026-07-30",
    "closing_date": null,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-12",
-   "times_seen": 17,
+   "last_seen": "2026-12-13",
+   "times_seen": 18,
    "status": "active",
    "categories": [
     "watchlist"
@@ -9378,6 +9546,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -9736,8 +9909,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
-   "times_seen": 16,
+   "last_seen": "2026-12-13",
+   "times_seen": 17,
    "status": "active",
    "categories": [
     "grad_2027_pipeline",
@@ -9835,6 +10008,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -10327,8 +10505,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
-   "times_seen": 2,
+   "last_seen": "2026-12-13",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "most_matched",
@@ -10357,6 +10535,11 @@
     },
     {
      "date": "2026-12-06",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -10498,8 +10681,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
-   "times_seen": 3,
+   "last_seen": "2026-12-13",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "remote_canada"
@@ -10529,6 +10712,11 @@
     },
     {
      "date": "2026-12-06",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -11412,8 +11600,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-12",
-   "times_seen": 9,
+   "last_seen": "2026-12-13",
+   "times_seen": 10,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -11477,6 +11665,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -12055,8 +12248,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-11",
-   "times_seen": 9,
+   "last_seen": "2026-12-13",
+   "times_seen": 10,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -12122,6 +12315,11 @@
      "date": "2026-12-11",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -12141,8 +12339,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-07",
-   "times_seen": 3,
+   "last_seen": "2026-12-13",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -12174,6 +12372,11 @@
     },
     {
      "date": "2026-12-07",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -12349,8 +12552,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-07",
-   "times_seen": 4,
+   "last_seen": "2026-12-13",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "most_matched"
@@ -12385,6 +12588,11 @@
     },
     {
      "date": "2026-12-07",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -13382,8 +13590,8 @@
    "posted_date": "2026-11-06",
    "closing_date": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-12",
-   "times_seen": 15,
+   "last_seen": "2026-12-13",
+   "times_seen": 16,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -13476,6 +13684,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -13669,8 +13882,8 @@
    "posted_date": "2026-10-28",
    "closing_date": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12",
-   "times_seen": 12,
+   "last_seen": "2026-12-13",
+   "times_seen": 13,
    "status": "active",
    "categories": [
     "watchlist"
@@ -13747,6 +13960,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -13834,8 +14052,8 @@
    "posted_date": "2026-11-20",
    "closing_date": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12",
-   "times_seen": 11,
+   "last_seen": "2026-12-13",
+   "times_seen": 12,
    "status": "active",
    "categories": [],
    "match_score": 45,
@@ -13906,6 +14124,11 @@
      "date": "2026-12-12",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -13925,8 +14148,8 @@
    "posted_date": "2026-11-17",
    "closing_date": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12",
-   "times_seen": 12,
+   "last_seen": "2026-12-13",
+   "times_seen": 13,
    "status": "active",
    "categories": [],
    "match_score": 35,
@@ -13999,6 +14222,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -14463,8 +14691,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-12",
-   "times_seen": 12,
+   "last_seen": "2026-12-13",
+   "times_seen": 13,
    "status": "active",
    "categories": [
     "grad_2027_pipeline",
@@ -14540,6 +14768,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -15604,8 +15837,8 @@
    "posted_date": "2026-11-17",
    "closing_date": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-04",
-   "times_seen": 4,
+   "last_seen": "2026-12-13",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -15646,6 +15879,11 @@
     },
     {
      "date": "2026-12-04",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -15812,8 +16050,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
-   "times_seen": 3,
+   "last_seen": "2026-12-13",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "grad_2027_pipeline"
@@ -15844,6 +16082,11 @@
     },
     {
      "date": "2026-12-07",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -16189,8 +16432,8 @@
    "posted_date": "2026-12-01",
    "closing_date": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-12",
-   "times_seen": 5,
+   "last_seen": "2026-12-13",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "grad_2027_pipeline",
@@ -16233,6 +16476,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -16738,8 +16986,8 @@
    "posted_date": "2026-11-02",
    "closing_date": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-12",
-   "times_seen": 7,
+   "last_seen": "2026-12-13",
+   "times_seen": 8,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -16791,6 +17039,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -17748,8 +18001,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
-   "times_seen": 4,
+   "last_seen": "2026-12-13",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -17788,6 +18041,11 @@
     },
     {
      "date": "2026-12-10",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -18274,8 +18532,8 @@
    "posted_date": "2026-11-30",
    "closing_date": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-12",
-   "times_seen": 5,
+   "last_seen": "2026-12-13",
+   "times_seen": 6,
    "status": "active",
    "categories": [],
    "match_score": 58,
@@ -18315,6 +18573,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -18393,8 +18656,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-12",
-   "times_seen": 3,
+   "last_seen": "2026-12-13",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "side_income",
@@ -18426,6 +18689,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -18492,8 +18760,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
-   "times_seen": 3,
+   "last_seen": "2026-12-13",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -18528,6 +18796,11 @@
     },
     {
      "date": "2026-12-11",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -18732,8 +19005,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "times_seen": 1,
+   "last_seen": "2026-12-13",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -18758,6 +19031,11 @@
      "date": "2026-12-05",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -18901,8 +19179,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-08",
-   "times_seen": 3,
+   "last_seen": "2026-12-13",
+   "times_seen": 4,
    "status": "active",
    "categories": [],
    "match_score": 68,
@@ -18930,6 +19208,11 @@
     },
     {
      "date": "2026-12-08",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -18999,8 +19282,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-07",
-   "times_seen": 2,
+   "last_seen": "2026-12-13",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "watchlist"
@@ -19030,6 +19313,11 @@
      "date": "2026-12-07",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -19049,8 +19337,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-12",
-   "times_seen": 4,
+   "last_seen": "2026-12-13",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "remote_canada"
@@ -19088,6 +19376,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -19852,8 +20145,8 @@
    "posted_date": "2026-11-17",
    "closing_date": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-11",
-   "times_seen": 3,
+   "last_seen": "2026-12-13",
+   "times_seen": 4,
    "status": "active",
    "categories": [],
    "match_score": 64,
@@ -19883,6 +20176,11 @@
     },
     {
      "date": "2026-12-11",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -20190,8 +20488,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-12",
-   "times_seen": 3,
+   "last_seen": "2026-12-13",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -20223,6 +20521,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-13",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -20878,8 +21181,8 @@
    "posted_date": "2026-12-08",
    "closing_date": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "times_seen": 1,
+   "last_seen": "2026-12-13",
+   "times_seen": 2,
    "status": "active",
    "categories": [],
    "match_score": 34,
@@ -20901,6 +21204,11 @@
      "date": "2026-12-11",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -20965,8 +21273,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "times_seen": 1,
+   "last_seen": "2026-12-13",
+   "times_seen": 2,
    "status": "unknown",
    "categories": [],
    "match_score": 70,
@@ -20988,6 +21296,11 @@
      "date": "2026-12-11",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -21007,8 +21320,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "times_seen": 1,
+   "last_seen": "2026-12-13",
+   "times_seen": 2,
    "status": "unknown",
    "categories": [],
    "match_score": 64,
@@ -21030,6 +21343,11 @@
      "date": "2026-12-11",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -21180,8 +21498,8 @@
    "posted_date": "2026-12-11",
    "closing_date": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
-   "times_seen": 1,
+   "last_seen": "2026-12-13",
+   "times_seen": 2,
    "status": "active",
    "categories": [],
    "match_score": 44,
@@ -21203,6 +21521,11 @@
      "date": "2026-12-12",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-13",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -21461,6 +21784,315 @@
    "history": [
     {
      "date": "2026-12-12",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-clubhouse-golf-intermediate-ui-ux-designer-tee-on-cloud",
+   "title": "Intermediate UI/UX Designer (Tee On Cloud)",
+   "employer": "Clubhouse Golf",
+   "region": "toronto",
+   "city": "Kitchener, ON (hybrid, 3 days in office)",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "intermediate",
+   "role_family": "ux_product_design",
+   "salary_text": "$60,000–$70,000 per year",
+   "salary_min_cad": 60000,
+   "salary_max_cad": 70000,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "watchlist"
+   ],
+   "match_score": 74,
+   "ai_related": false,
+   "skills_tags": [
+    "POS",
+    "B2B SaaS",
+    "design system",
+    "Figma",
+    "WCAG",
+    "data-heavy UI",
+    "design QA",
+    "AI design tools"
+   ],
+   "why": "Golf-course SaaS covering POS, bookings, memberships and payments, with design-system upkeep, WCAG and design QA. That lines up with his POS/procurement work, design-system experience and QA background, though the 2–4 yr level is below his 9 years.",
+   "eligibility_note": "Full-time, 3 days a week in the Kitchener office, so not compatible with full-time study in Regina; worth watching for a Jan 2028 move.",
+   "url": "https://to.indeed.com/aaws78qpf772",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-neo-digital-ai-developer-agentic-seo-platform-contract-to-full-time",
+   "title": "AI Developer, Agentic SEO Platform (Contract to Full-Time)",
+   "employer": "NEO DIGITAL",
+   "region": "alberta",
+   "city": "Edmonton, AB (work from home, Edmonton residents only)",
+   "work_mode": "remote",
+   "employment_type": "contract",
+   "seniority": "intermediate",
+   "role_family": "ai_engineering",
+   "salary_text": "$50,000–$70,000 per year; contract rate set by applicant; 20–40 h/wk",
+   "salary_min_cad": 50000,
+   "salary_max_cad": 70000,
+   "posted_date": "2026-11-25",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 46,
+   "ai_related": true,
+   "skills_tags": [
+    "agentic AI",
+    "React/TypeScript",
+    "Claude Code",
+    "LLM structured output",
+    "human QA",
+    "SEO",
+    "WordPress/PHP"
+   ],
+   "why": "Builds human-in-the-loop agent pipelines in React/TypeScript and asks for daily Claude Code/Cursor use, which suits his front-end skills and QA habits. But it is development-first and SEO-heavy, not design.",
+   "eligibility_note": "Must live in Edmonton or nearby and attend monthly in-person meetings; hours are flexible (part-time possible during the contract).",
+   "url": "https://to.indeed.com/aak4dlll8b7x",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-morgan-construction-environmental-ltd-ai-and-automation-developer",
+   "title": "AI and Automation Developer",
+   "employer": "Morgan Construction & Environmental Ltd.",
+   "region": "alberta",
+   "city": "Edmonton, AB (in office)",
+   "work_mode": "onsite",
+   "employment_type": "full-time",
+   "seniority": "intermediate",
+   "role_family": "ai_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-11",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 28,
+   "ai_related": true,
+   "skills_tags": [
+    "Python",
+    "SQL",
+    "Azure",
+    "Power Platform",
+    "LLM integration",
+    "RAG"
+   ],
+   "why": "LLM-integration and agentic-workflow work for a construction firm; he could bring the user-facing side, but the core is Python/SQL/Azure engineering with 3+ years required.",
+   "eligibility_note": "In-office Mon–Fri in Edmonton, full-time; engineering-only stack.",
+   "url": "https://to.indeed.com/aay7tpd4y74w",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-university-of-toronto-scarborough-learning-strategist-accessibility-specialist",
+   "title": "Learning Strategist, Accessibility Specialist",
+   "employer": "University of Toronto Scarborough",
+   "region": "toronto",
+   "city": "Toronto, ON (UTSC campus)",
+   "work_mode": "onsite",
+   "employment_type": "full-time",
+   "seniority": "experienced",
+   "role_family": "accessibility",
+   "salary_text": "USW Pay Band 13: $89,794, rising by annual steps to $114,832",
+   "salary_min_cad": 89794,
+   "salary_max_cad": 114832,
+   "posted_date": "2026-12-10",
+   "closing_date": "2027-01-10",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "watchlist"
+   ],
+   "match_score": 54,
+   "ai_related": false,
+   "skills_tags": [
+    "accessibility",
+    "learning disabilities",
+    "assistive technology",
+    "Kurzweil",
+    "JAWS",
+    "workshops"
+   ],
+   "why": "Supports students with learning disabilities and assesses assistive technology fit, which is close to his thesis on AI-assisted library search for students with dyslexia and his teaching background.",
+   "eligibility_note": "Asks for 4+ years working directly with students with disabilities as a learning strategist; full-time on campus, so not compatible with study in Regina.",
+   "url": "https://www.workopolis.com/jobsearch/viewjob/gpR94fXbA51P2GS-SCvAVpGsodTXTDxTqVG4vIP4r7ziQ3De4B0SlPyfhkBCdnSa",
+   "source": "Workopolis",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-randstad-government-of-alberta-digital-client-service-designer-remote-12-month-goa",
+   "title": "Service Designer – remote, 12-month GoA contract",
+   "employer": "Randstad – Government of Alberta digital client",
+   "region": "alberta",
+   "city": "Edmonton, AB (fully remote)",
+   "work_mode": "remote",
+   "employment_type": "contract",
+   "seniority": "intermediate",
+   "role_family": "service_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 66,
+   "ai_related": false,
+   "skills_tags": [
+    "service design",
+    "field research",
+    "usability testing",
+    "Agile",
+    "public sector"
+   ],
+   "why": "Fully remote service-design contract in the GoA Digital Design and Delivery division asking for field research, usability testing and Agile product teams, which fits his UX research and enterprise delivery experience.",
+   "eligibility_note": "Asks for 2+ years on Government of Alberta digital transformation work; 12-month full-time contract, hard to combine with full-time study. No posting date shown.",
+   "url": "https://www.randstad.ca/jobs/-_-_C84W6LVPROEN",
+   "source": "Randstad",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-digital-unnamed-toronto-financial-institution-intermediate-design-strateg",
+   "title": "Intermediate Design Strategist – Enterprise Innovation & Design, 6-month contract",
+   "employer": "Randstad Digital – unnamed Toronto financial institution",
+   "region": "toronto",
+   "city": "Toronto, ON (hybrid, 3 days in office)",
+   "work_mode": "hybrid",
+   "employment_type": "contract",
+   "seniority": "experienced",
+   "role_family": "service_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [],
+   "match_score": 62,
+   "ai_related": false,
+   "skills_tags": [
+    "experience strategy",
+    "design research",
+    "enterprise",
+    "financial services",
+    "AI (asset)"
+   ],
+   "why": "Strategy and research for complex enterprise experiences at a bank, where his rules-engine and enterprise SaaS work and his HCI degree fit; AI experience is listed as an asset.",
+   "eligibility_note": "Hybrid 3 days/week in downtown Toronto, early-February start; not compatible with full-time study in Regina. No posting date shown.",
+   "url": "https://www.randstad.ca/jobs/ux-designer-design-strategist_toronto_46381835",
+   "source": "Randstad",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-bank-ux-designer-banking-6-month-contract-2-days-onsite",
+   "title": "UX Designer – banking, 6-month contract, 2 days onsite",
+   "employer": "Randstad – unnamed Toronto bank",
+   "region": "toronto",
+   "city": "Toronto, ON (2 days a week onsite)",
+   "work_mode": "hybrid",
+   "employment_type": "contract",
+   "seniority": "intermediate",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [],
+   "match_score": 58,
+   "ai_related": false,
+   "skills_tags": [
+    "Figma",
+    "Axure",
+    "web and mobile",
+    "prototyping",
+    "financial services"
+   ],
+   "why": "Web and mobile banking UX with Figma and prototyping; his financial rules-engine work covers the financial-services experience they prefer.",
+   "eligibility_note": "2 days a week onsite in downtown Toronto; 6-month contract. No posting date shown.",
+   "url": "https://www.randstad.ca/jobs/-_-_GPTVFV4PROEN",
+   "source": "Randstad",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
      "event": "first_seen",
      "note": "Daily scan"
     }
