@@ -753,35 +753,37 @@
   {
    "date": "2026-12-13",
    "run_type": "daily",
-   "new": 7,
+   "new": 21,
    "seen_again": 58,
    "closed_today": 0,
    "active_by_region": {
-    "regina": 58,
-    "toronto": 177,
-    "alberta": 70
+    "regina": 64,
+    "toronto": 183,
+    "alberta": 72
    },
    "new_by_region": {
-    "regina": 0,
-    "toronto": 4,
-    "alberta": 3
+    "regina": 6,
+    "toronto": 10,
+    "alberta": 5
    },
-   "ai_related_share_active": 0.384,
+   "ai_related_share_active": 0.389,
    "coverage": {
     "worked": [
      "Indeed connector (17 searches across Regina, Saskatoon, Toronto, Calgary, Edmonton and remote; 3 new: Tee On/Clubhouse Golf UI/UX, NEO DIGITAL AI developer, Morgan AI developer; 9 existing Indeed jobs re-sighted)",
      "Web search: UX/product/AI/conversational/accessibility/service design/co-op/graphic/AI dev queries per region plus tracked employers (Cohere, Wealthsimple, Jobber, Neo, SGI, SaskTel, SaskPower, FCC, U of R, GoA)",
-     "Pages fetched: Workopolis (UTSC), Randstad (3), Aquent, Teal (GoA), CareerBeacon (SaskIT, Cohere), JobLeads (Targeted Talent), IxDF (Robots & Pencils remote, conversational writer), builtin, City of Toronto, urcareers"
+     "Pages fetched: Workopolis (UTSC), Randstad (3), Aquent, Teal (GoA), CareerBeacon (SaskIT, Cohere), JobLeads (Targeted Talent), IxDF (Robots & Pencils remote, conversational writer), builtin, City of Toronto, urcareers",
+     "Dev-track follow-up scan (added on request): Indeed 15 searches for software/front-end/React/web/AI/ML/QA developer roles across Regina, Saskatoon, Toronto, Calgary, Edmonton and remote; 11 new from Indeed. Web search for dev roles at SaskTel, SGI, ISC, FCC, City of Regina, Amii, AltaML, City of Toronto and dev co-ops; pages fetched: Randstad (4), CareerBeacon (Amii), Employment Hero (Amii), Lever (AltaML), AnitaB (Google)"
     ],
     "blocked_or_thin": [
      "Indeed returned no Regina/Saskatoon UX or graphic roles; Calgary/Edmonton hits were mostly engineering/CAD",
      "Many hits stale or closed: ODAIA product designer and Cohere Sr PD North (no longer accepting), Critical Mass Calgary lead UX (removed), Netomi Sr Conversation Designer (removed), City of Toronto accessibility QA (ended), Aquent concept designer (Sep 2026 start), Randstad intermediate UX (contract to Nov 2026), U of R RA posting (2024)",
      "Several IxDF, Univeris Lever, Insight Global and Jobgether pages returned errors; Robots & Pencils Greenhouse page could not be fetched (re-sighted via IxDF copy)",
      "Randstad pages show no posting date; 3 contract roles added with status unknown",
-     "Re-sightings of most existing jobs come from search results, not fresh page fetches"
+     "Re-sightings of most existing jobs come from search results, not fresh page fetches",
+     "Dev roles closed or ineligible: City of Regina Front-End Developer & Web Strategist (not advertised), SaskTel Programmer Analyst (filled), City of Toronto Front End Specialist (ended), Amii ML Resident and NSS ML Engineer (closed Nov), Google MS Software Developer Intern Summer 2027 (closed Sept), AltaML Associate Software Engineer Winter 2027 (U of A/U of C/Waterloo/U of T students only); Clio co-op page failed to load"
     ]
    },
-   "notes": "7 new: Tee On UI/UX (POS SaaS, Kitchener), UTSC accessibility learning strategist (closes Jan 10), GoA remote service designer contract, 2 Randstad Toronto bank contracts, 2 Edmonton AI developer roles; thin day for Regina."
+   "notes": "21 new (7 design + 14 dev): Tee On UI/UX (POS SaaS, Kitchener), UTSC accessibility learning strategist (closes Jan 10), GoA remote service designer contract, 2 Randstad Toronto bank contracts, 2 Edmonton AI developer roles; thin day for Regina. Dev track: Randstad Junior UI/UX Developer (React + WCAG, closes Jan 4), Randstad Regina React front-end contract, Benji's part-time AI developer, DataAnnotation AI trainer, Insurity rules-engine developer, Ruby Health QA, plus Amii, COSReady, QA and AI dev roles."
   }
  ],
  "market_signals": [
@@ -22088,6 +22090,639 @@
    "why": "Web and mobile banking UX with Figma and prototyping; his financial rules-engine work covers the financial-services experience they prefer.",
    "eligibility_note": "2 days a week onsite in downtown Toronto; 6-month contract. No posting date shown.",
    "url": "https://www.randstad.ca/jobs/-_-_GPTVFV4PROEN",
+   "source": "Randstad",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-enterprise-client-junior-ui-ux-developer-12-month-hybrid-",
+   "title": "Junior UI/UX Developer (12-month hybrid contract)",
+   "employer": "Randstad – unnamed Toronto enterprise client",
+   "region": "toronto",
+   "city": "Toronto, ON (hybrid, 2–3 days onsite)",
+   "work_mode": "hybrid",
+   "employment_type": "contract",
+   "seniority": "intermediate",
+   "role_family": "ux_engineering",
+   "salary_text": "$36.39–$43.10 per hour",
+   "salary_min_cad": 75691,
+   "salary_max_cad": 89648,
+   "posted_date": "2026-10-06",
+   "closing_date": "2027-01-04",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "most_matched"
+   ],
+   "match_score": 80,
+   "ai_related": false,
+   "skills_tags": [
+    "React",
+    "TypeScript",
+    "HTML/CSS",
+    "WCAG 2.0 AA",
+    "AODA",
+    "Figma",
+    "design systems",
+    "Sitecore"
+   ],
+   "why": "A true design-plus-code hybrid: React/TypeScript front-end built from Figma and design systems, with WCAG/AODA accessibility. That's exactly his Figma + React/HTML/CSS mix plus his accessibility focus.",
+   "eligibility_note": "12-month contract, 2–3 days a week onsite in Toronto; not compatible with full-time study in Regina.",
+   "url": "https://www.randstad.com/jobs/junior-uiux-developer_toronto_47560101/",
+   "source": "Randstad",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-randstad-unnamed-regina-government-client-frontend-developer-react-typescript-regin",
+   "title": "Frontend Developer (React/TypeScript) – Regina government client",
+   "employer": "Randstad – unnamed Regina government client",
+   "region": "regina",
+   "city": "Regina, SK",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "experienced",
+   "role_family": "frontend_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [],
+   "match_score": 70,
+   "ai_related": false,
+   "skills_tags": [
+    "React",
+    "TypeScript",
+    "HTML/CSS",
+    "Tailwind/Sass",
+    "Jest",
+    "React Testing Library",
+    "Git",
+    "CI/CD"
+   ],
+   "why": "React, HTML and CSS front-end work for a Regina government client, with unit testing (Jest/RTL), which combines his front-end skills with his QA background. It's local to Regina.",
+   "eligibility_note": "Asks for 5+ years of front-end development; work mode, hours and posting date not shown.",
+   "url": "https://www.randstad.ca/jobs/-_-_VTQTW0PPROEN",
+   "source": "Randstad",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-benji-s-plants-part-time-contractor-ai-developer",
+   "title": "Part-Time Contractor, AI Developer",
+   "employer": "Benji's Plants",
+   "region": "regina",
+   "city": "Remote (Canada); company in Toronto and Vancouver",
+   "work_mode": "remote",
+   "employment_type": "part-time",
+   "seniority": "junior",
+   "role_family": "ai_engineering",
+   "salary_text": "$20–$30 per hour, 10–20 h/wk",
+   "salary_min_cad": 41600,
+   "salary_max_cad": 62400,
+   "posted_date": "2026-12-08",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada",
+    "side_income",
+    "student_track"
+   ],
+   "match_score": 72,
+   "ai_related": true,
+   "skills_tags": [
+    "Claude Code",
+    "LLM coding agents",
+    "web development",
+    "internal tools",
+    "code review"
+   ],
+   "why": "10–20 h/week remote work building internal ops and sales tools by directing Claude Code-style agents. That fits study hours and his web skills, and his QA eye helps with reviewing agent output.",
+   "eligibility_note": "Part-time contract; asks for hands-on agent-based development experience and a portfolio.",
+   "url": "https://to.indeed.com/aadv2cf6chgg",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-metanoya-marketing-software-developer-intern-ai-integrations",
+   "title": "Software Developer Intern – AI & Integrations",
+   "employer": "Metanoya Marketing",
+   "region": "regina",
+   "city": "Remote (Canada); team in Mississauga",
+   "work_mode": "remote",
+   "employment_type": "internship",
+   "seniority": "junior",
+   "role_family": "frontend_dev",
+   "salary_text": "$17.95–$20.00 per hour, up to 20 h/wk",
+   "salary_min_cad": 37336,
+   "salary_max_cad": 41600,
+   "posted_date": "2026-12-05",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada",
+    "side_income",
+    "student_track"
+   ],
+   "match_score": 60,
+   "ai_related": true,
+   "skills_tags": [
+    "Next.js",
+    "TypeScript",
+    "React",
+    "APIs",
+    "AI agents",
+    "testing"
+   ],
+   "why": "Part-time remote internship (≤20 h) building Next.js/TypeScript internal tools and API integrations and testing with real staff. It fits his student status and React skills, but pay is intern level.",
+   "eligibility_note": "Intern pay; asks whether you're currently in university (he is).",
+   "url": "https://to.indeed.com/aashm6pnrm88",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-dataannotation-full-stack-developer-ai-trainer",
+   "title": "Full Stack Developer – AI Trainer",
+   "employer": "DataAnnotation",
+   "region": "regina",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "contract",
+   "seniority": "experienced",
+   "role_family": "ai_training_eval",
+   "salary_text": "up to $40–$150 USD per hour, project-based",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-10-13",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada",
+    "side_income",
+    "student_track"
+   ],
+   "match_score": 64,
+   "ai_related": true,
+   "skills_tags": [
+    "AI evaluation",
+    "JavaScript/TypeScript",
+    "React",
+    "code review",
+    "flexible hours"
+   ],
+   "why": "Flexible-hours remote work evaluating AI-generated code and writing coding tasks in JS/TS/React. It's an easy fit around study and uses his QA instincts.",
+   "eligibility_note": "Gig-style contract with no guaranteed hours; entry is by online assessment; paid in USD via PayPal.",
+   "url": "https://to.indeed.com/aamrfgf4cwqd",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-ruby-health-qa-analyst",
+   "title": "QA Analyst",
+   "employer": "Ruby Health",
+   "region": "regina",
+   "city": "Remote (anywhere in Canada, ET hours)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "junior",
+   "role_family": "qa_testing",
+   "salary_text": "$42,300–$55,300 per year",
+   "salary_min_cad": 42300,
+   "salary_max_cad": 55300,
+   "posted_date": "2026-11-18",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 56,
+   "ai_related": false,
+   "skills_tags": [
+    "manual testing",
+    "regression",
+    "API testing",
+    "WCAG/AODA",
+    "Playwright",
+    "AI-assisted testing",
+    "healthtech"
+   ],
+   "why": "Remote QA for clinic booking and check-in tools, with accessibility testing and AI-assisted test generation. QA was his first career, though this is a junior role.",
+   "eligibility_note": "Full-time on Eastern Time business hours; junior pay.",
+   "url": "https://to.indeed.com/aalr7j2nqkdp",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-insurity-developer-i-policy-decisions",
+   "title": "Developer I – Policy Decisions",
+   "employer": "Insurity",
+   "region": "regina",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "contract",
+   "seniority": "junior",
+   "role_family": "software_dev",
+   "salary_text": "$65,000–$126,000 career-level range",
+   "salary_min_cad": 65000,
+   "salary_max_cad": 126000,
+   "posted_date": "2026-12-04",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada"
+   ],
+   "match_score": 60,
+   "ai_related": true,
+   "skills_tags": [
+    "rules engine",
+    "rating",
+    "React",
+    "C#/.NET",
+    "SQL",
+    "Azure",
+    "Claude Code",
+    "Replit"
+   ],
+   "why": "Builds an insurance rules and rating engine with React front-ends and Claude/Replit AI-assisted development, which is close to his Annex Cloud rules-engine work.",
+   "eligibility_note": "Fixed-term full-time contract; needs strong C#/.NET, SQL and Azure.",
+   "url": "https://to.indeed.com/aakhbxkj2wkq",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-cosready-incorporated-full-stack-web-mobile-developer-frontend-focused",
+   "title": "Full-Stack Web & Mobile Developer (Frontend-Focused)",
+   "employer": "COSReady Incorporated",
+   "region": "toronto",
+   "city": "Greater Toronto Area, ON (remote)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "experienced",
+   "role_family": "frontend_dev",
+   "salary_text": "$61,500–$72,000 per year",
+   "salary_min_cad": 61500,
+   "salary_max_cad": 72000,
+   "posted_date": "2026-11-16",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada"
+   ],
+   "match_score": 60,
+   "ai_related": true,
+   "skills_tags": [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "React Native/Expo",
+    "booking/scheduling SaaS",
+    "regression testing"
+   ],
+   "why": "Front-end-heavy React/Next.js work turning UI mockups into booking, scheduling and dashboard features, plus regression testing. This suits a designer who codes.",
+   "eligibility_note": "Full-time; asks for 4+ years of professional software development and React Native experience.",
+   "url": "https://to.indeed.com/aaxwrm6z79rp",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-alberta-machine-intelligence-institute-amii-software-engineer-full-stack-rag",
+   "title": "Software Engineer (full-stack, RAG)",
+   "employer": "Alberta Machine Intelligence Institute (Amii)",
+   "region": "alberta",
+   "city": "Edmonton, AB (downtown office)",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "intermediate",
+   "role_family": "ai_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-01",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 56,
+   "ai_related": true,
+   "skills_tags": [
+    "React/TypeScript",
+    "REST/GraphQL",
+    "RAG",
+    "vector databases",
+    "Kubernetes",
+    "cloud"
+   ],
+   "why": "Full-stack React/TypeScript work on RAG and vector-database products at Alberta's AI institute. It's a strong AI-ecosystem foothold for 2028.",
+   "eligibility_note": "Full-time; asks for 2+ yrs full-stack, a CS/SE degree, plus Kubernetes and cloud experience. Posting date is approximate (\"12 days ago\").",
+   "url": "https://www.careerbeacon.com/en/job/2246963/alberta-machine-intelligence-institute/software-engineer/edmonton",
+   "source": "CareerBeacon",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-isgsearch-unnamed-toronto-public-sector-client-systems-testing-qa-specialist-senio",
+   "title": "Systems Testing/QA Specialist – Senior (12-month contract, AODA)",
+   "employer": "isgSearch – unnamed Toronto public-sector client",
+   "region": "toronto",
+   "city": "Toronto, ON",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "qa_testing",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 50,
+   "ai_related": false,
+   "skills_tags": [
+    "test strategy",
+    "Selenium",
+    "Postman",
+    "AODA accessibility testing",
+    "JMeter",
+    "SQL"
+   ],
+   "why": "Enterprise QA with heavy AODA accessibility testing, which combines his QA first career with his accessibility focus.",
+   "eligibility_note": "Asks for 12+ years of enterprise software testing; 12-month full-time contract.",
+   "url": "https://to.indeed.com/aagy6f9j4gk2",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-cyber-infomax-solutions-inc-systems-testing-qa-specialist-senior-rules-engine-acce",
+   "title": "Systems Testing/QA Specialist – Senior (rules engine, accessibility)",
+   "employer": "Cyber-Infomax Solutions Inc.",
+   "region": "toronto",
+   "city": "Toronto, ON (hybrid)",
+   "work_mode": "hybrid",
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "qa_testing",
+   "salary_text": "$55–$60 per hour",
+   "salary_min_cad": 114400,
+   "salary_max_cad": 124800,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 52,
+   "ai_related": false,
+   "skills_tags": [
+    "rule-driven systems",
+    "IBM J-Rules",
+    "Jira",
+    "JAWS/NVDA/WAVE",
+    "test automation"
+   ],
+   "why": "Testing rule-driven business systems (IBM J-Rules) with JAWS/NVDA accessibility tools. That matches his rules-engine and QA history.",
+   "eligibility_note": "Senior: one requisition asks for 12+ years of testing; hybrid in Toronto, must commute.",
+   "url": "https://to.indeed.com/aapbjdcqr8y8",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-vrcave-senior-full-stack-developer",
+   "title": "Senior Full-Stack Developer",
+   "employer": "vrCAVE",
+   "region": "alberta",
+   "city": "Edmonton, AB (hybrid, office Mon/Wed/Fri)",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-13",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 40,
+   "ai_related": false,
+   "skills_tags": [
+    "React",
+    "TypeScript",
+    "REST/GraphQL",
+    "AWS",
+    "AI coding tools",
+    "LLM APIs"
+   ],
+   "why": "Leads new web/cloud products in React/TypeScript for a VR company and values AI coding tools, but this is a senior full-stack lead role.",
+   "eligibility_note": "Full-time hybrid in Edmonton; 5+ years of production full-stack plus AWS required.",
+   "url": "https://to.indeed.com/aa6l9hl8zkjd",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-intact-ai-developer-intact-lab",
+   "title": "AI Developer – Intact Lab",
+   "employer": "Intact",
+   "region": "toronto",
+   "city": "Toronto, ON (hybrid)",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "experienced",
+   "role_family": "ai_engineering",
+   "salary_text": "$94,200–$115,200 + 10% bonus target",
+   "salary_min_cad": 94200,
+   "salary_max_cad": 115200,
+   "posted_date": "2026-12-06",
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 36,
+   "ai_related": true,
+   "skills_tags": [
+    "Python",
+    "MLOps",
+    "production AI",
+    "unit testing",
+    "code review"
+   ],
+   "why": "Productionizes AI research at an insurer. His testing discipline is relevant, but the role is Python/MLOps engineering.",
+   "eligibility_note": "5+ years of software development and strong Python/ML required; 24/7 production support; no immigration sponsorship.",
+   "url": "https://to.indeed.com/aasyxz2ljt4q",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-13",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-enterprise-client-senior-software-developer-front-end-11-",
+   "title": "Senior Software Developer – Front End (11-month onsite contract)",
+   "employer": "Randstad – unnamed Toronto enterprise client",
+   "region": "toronto",
+   "city": "Toronto, ON (onsite 5 days)",
+   "work_mode": "onsite",
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "frontend_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [],
+   "match_score": 42,
+   "ai_related": false,
+   "skills_tags": [
+    "TypeScript",
+    "component-based UI",
+    "Azure DevOps",
+    "OAuth 2.0/JWT",
+    "REST"
+   ],
+   "why": "Component-based TypeScript front-end on a large multi-client web app; his front-end skills fit, but it's senior engineering.",
+   "eligibility_note": "Fully onsite 5 days in Toronto, 11 months; no posting date shown.",
+   "url": "https://www.randstad.com/jobs/senior-software-developer-front-end_toronto_47644743/",
    "source": "Randstad",
    "verified": "page-fetched",
    "history": [
