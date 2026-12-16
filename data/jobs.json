@@ -3,7 +3,7 @@
   "schema_version": 1,
   "name": "Job Radar — Regina · Toronto · Alberta",
   "created": "2026-11-23",
-  "last_run": "2026-12-15",
+  "last_run": "2026-12-16",
   "timezone": "America/Regina",
   "schedule": "Daily 06:40 America/Regina",
   "profile_summary": "UX/Product designer, 9 yrs (Software QA → UX/UI). Enterprise SaaS, loyalty/financial rules engines, POS/procurement, design systems, Figma + React/HTML/CSS. MSc HCI (University of Regina, thesis: AI-assisted search for students with dyslexia), graduating Dec 2027. Past: VFX rotoscoping lead + instructor, creative strategist/print.",
@@ -854,6 +854,42 @@
     ]
    },
    "notes": "30 new (9 design + 21 dev): Valtech Jr AI Native Experience Designer and gaiia billing product designer (both remote Canada), GHD UX & Product Design Lead, RBC summer 2027 product design and developer terms (apply by Jan 17), Randstad UX-focused front-end contract, Achievers front-end, Robots & Pencils and Amii QA."
+  },
+  {
+   "date": "2026-12-16",
+   "run_type": "daily",
+   "new": 49,
+   "seen_again": 40,
+   "closed_today": 0,
+   "active_by_region": {
+    "regina": 74,
+    "toronto": 235,
+    "alberta": 82
+   },
+   "new_by_region": {
+    "regina": 6,
+    "toronto": 38,
+    "alberta": 5
+   },
+   "ai_related_share_active": 0.371,
+   "coverage": {
+    "worked": [
+     "Indeed connector: 41 searches completed (18 design, 23 dev) across Regina, Saskatoon, Toronto, Calgary, Edmonton and remote, plus 9 job-detail pages read; the connector was down for the first part of the run",
+     "Web search: 34 queries (12 design, 17 dev, 5 covering both tracks). Total searches: 30 design, 40 dev, 5 both",
+     "Listing pages read: startup.jobs (Toronto and Canada product design, Toronto internships), UIUXjobsboard Toronto, Randstad (UX, QA, Toronto developer, Edmonton IT, remote tech), CoopConnected summer 2027, csjobs.ca Calgary, ShyftLabs on Lever",
+     "Single postings read: Chatbase, Meltwater, Dialpad, Feathery, Decoda Health, Air Canada, BMO, ShyftLabs interns, Ashby"
+    ],
+    "blocked_or_thin": [
+     "Indeed hit its rate limit near the end: details for the RBC product design summer role, Clear Prism, CGI QA and Klick were not read, and a few last searches (web developer Regina, product designer Calgary, machine learning Toronto, RBC student roles) did not run",
+     "Indeed returned no Regina or Saskatoon results for UX, graphic or QA, and nothing relevant for software developer",
+     "Several page fetches needed an approval nobody was there to give: Jobber and Robots & Pencils boards, Randstad postings, Stripe, EverCommerce, Dropbox, Ideogram, STACK IT and Borrowell. Those new jobs rest on listing pages and are marked search-snippet",
+     "CareerBeacon, talent.com, Workopolis and eluta pages would not load; many fetched pages are stored copies a few days old",
+     "Re-sightings come from Indeed results, listing pages and search results, not fresh reads of each posting; most IxDF, Greenhouse and Wealthsimple jobs were not re-checked today",
+     "Dropped as stale or closed: 7shifts Software Developer Mid-Market (no longer accepting), SaskTel Junior Java (closed March), SuperQ Full Stack UI/UX (July), Kardow React contract (closed October)",
+     "Not reached directly: FCC, SGI, SaskTel, SaskPower, SaskEnergy, ISC, CAA SK, Cameco, City of Regina, U of R, SRC, Government of Alberta, Ontario Public Service, City of Toronto boards"
+    ]
+   },
+   "notes": "49 new (23 design + 26 dev): RBC Digital Design summer 2027 research and product design student roles, Meltwater Platform AI, Feathery, Chatbase and Dialpad product design, Decoda Health design engineer, remote POS tester contract, Deloitte AI-first developer. Indeed was down early and rate-limited late."
   }
  ],
  "market_signals": [
@@ -2538,8 +2574,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-15",
-   "times_seen": 17,
+   "last_seen": "2026-12-16",
+   "times_seen": 18,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -2655,6 +2691,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -2889,8 +2930,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-15",
-   "times_seen": 20,
+   "last_seen": "2026-12-16",
+   "times_seen": 21,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -3015,6 +3056,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -4640,8 +4686,8 @@
    "posted_date": "2026-09-11",
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-12",
-   "times_seen": 4,
+   "last_seen": "2026-12-16",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "grad_2027_pipeline",
@@ -4682,6 +4728,11 @@
     },
     {
      "date": "2026-12-12",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -4862,8 +4913,8 @@
    "posted_date": "2026-09-01",
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-15",
-   "times_seen": 4,
+   "last_seen": "2026-12-16",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "grad_2027_pipeline",
@@ -4900,6 +4951,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -9348,8 +9404,8 @@
    "posted_date": null,
    "closing_date": "2027-01-18",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-11",
-   "times_seen": 5,
+   "last_seen": "2026-12-16",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "watchlist"
@@ -9390,6 +9446,11 @@
     },
     {
      "date": "2026-12-11",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -11445,7 +11506,7 @@
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-25",
    "times_seen": 1,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "remote_canada"
    ],
@@ -11466,6 +11527,11 @@
      "date": "2026-11-25",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -11579,8 +11645,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-15",
-   "times_seen": 8,
+   "last_seen": "2026-12-16",
+   "times_seen": 9,
    "status": "active",
    "categories": [
     "grad_2027_pipeline"
@@ -11637,6 +11703,11 @@
      "date": "2026-12-15",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -11656,8 +11727,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-07",
-   "times_seen": 3,
+   "last_seen": "2026-12-16",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "watchlist"
@@ -11688,6 +11759,11 @@
     },
     {
      "date": "2026-12-07",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -12609,8 +12685,8 @@
    "posted_date": "2026-10-24",
    "closing_date": "2027-01-22",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-26",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "watchlist"
@@ -12634,6 +12710,11 @@
      "date": "2026-11-26",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -12786,8 +12867,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-15",
-   "times_seen": 11,
+   "last_seen": "2026-12-16",
+   "times_seen": 12,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -12861,6 +12942,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -14138,8 +14224,8 @@
    "posted_date": "2026-11-06",
    "closing_date": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-15",
-   "times_seen": 18,
+   "last_seen": "2026-12-16",
+   "times_seen": 19,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -14249,6 +14335,11 @@
      "date": "2026-12-15",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -14328,8 +14419,8 @@
    "posted_date": "2026-10-22",
    "closing_date": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-15",
-   "times_seen": 7,
+   "last_seen": "2026-12-16",
+   "times_seen": 8,
    "status": "active",
    "categories": [],
    "match_score": 64,
@@ -14378,6 +14469,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -14445,8 +14541,8 @@
    "posted_date": "2026-10-28",
    "closing_date": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
-   "times_seen": 14,
+   "last_seen": "2026-12-16",
+   "times_seen": 15,
    "status": "active",
    "categories": [
     "watchlist"
@@ -14535,6 +14631,11 @@
      "date": "2026-12-15",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -14620,8 +14721,8 @@
    "posted_date": "2026-11-20",
    "closing_date": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
-   "times_seen": 14,
+   "last_seen": "2026-12-16",
+   "times_seen": 15,
    "status": "active",
    "categories": [],
    "match_score": 45,
@@ -14705,6 +14806,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -14918,8 +15024,8 @@
    "posted_date": "2026-11-12",
    "closing_date": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-15",
-   "times_seen": 12,
+   "last_seen": "2026-12-16",
+   "times_seen": 13,
    "status": "active",
    "categories": [
     "remote_canada"
@@ -14995,6 +15101,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -16549,8 +16660,8 @@
    "posted_date": "2026-10-20",
    "closing_date": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-15",
-   "times_seen": 4,
+   "last_seen": "2026-12-16",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "grad_2027_pipeline"
@@ -16587,6 +16698,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -17660,8 +17776,8 @@
    "posted_date": "2026-11-02",
    "closing_date": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-15",
-   "times_seen": 10,
+   "last_seen": "2026-12-16",
+   "times_seen": 11,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -17728,6 +17844,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -19241,8 +19362,8 @@
    "posted_date": "2026-11-30",
    "closing_date": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-15",
-   "times_seen": 7,
+   "last_seen": "2026-12-16",
+   "times_seen": 8,
    "status": "active",
    "categories": [],
    "match_score": 58,
@@ -19292,6 +19413,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -20640,8 +20766,8 @@
    "posted_date": "2026-11-17",
    "closing_date": "2027-01-17",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [],
    "match_score": 60,
@@ -20664,6 +20790,11 @@
      "date": "2026-12-07",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -21045,8 +21176,8 @@
    "posted_date": "2026-12-08",
    "closing_date": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "times_seen": 2,
+   "last_seen": "2026-12-16",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "most_matched",
@@ -21077,6 +21208,11 @@
     },
     {
      "date": "2026-12-11",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -21244,8 +21380,8 @@
    "posted_date": "2026-12-02",
    "closing_date": "2027-01-31",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-15",
-   "times_seen": 2,
+   "last_seen": "2026-12-16",
+   "times_seen": 3,
    "status": "active",
    "categories": [],
    "match_score": 30,
@@ -21270,6 +21406,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -22009,8 +22150,8 @@
    "posted_date": "2026-12-08",
    "closing_date": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-15",
-   "times_seen": 3,
+   "last_seen": "2026-12-16",
+   "times_seen": 4,
    "status": "active",
    "categories": [],
    "match_score": 34,
@@ -22040,6 +22181,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -22378,8 +22524,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-14",
-   "times_seen": 2,
+   "last_seen": "2026-12-16",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "remote_canada"
@@ -22408,6 +22554,11 @@
     },
     {
      "date": "2026-12-14",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -22653,8 +22804,8 @@
    "posted_date": "2026-12-10",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-15",
-   "times_seen": 3,
+   "last_seen": "2026-12-16",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "watchlist"
@@ -22691,6 +22842,11 @@
      "date": "2026-12-15",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -22710,8 +22866,8 @@
    "posted_date": "2026-11-25",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-15",
-   "times_seen": 3,
+   "last_seen": "2026-12-16",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -22745,6 +22901,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -22997,8 +23158,8 @@
    "posted_date": "2026-10-06",
    "closing_date": "2027-01-04",
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-15",
-   "times_seen": 3,
+   "last_seen": "2026-12-16",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "most_matched"
@@ -23033,6 +23194,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -23104,8 +23270,8 @@
    "posted_date": "2026-12-08",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-15",
-   "times_seen": 3,
+   "last_seen": "2026-12-16",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -23142,6 +23308,11 @@
      "date": "2026-12-15",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -23161,8 +23332,8 @@
    "posted_date": "2026-12-05",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-15",
-   "times_seen": 3,
+   "last_seen": "2026-12-16",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -23200,6 +23371,11 @@
      "date": "2026-12-15",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -23219,8 +23395,8 @@
    "posted_date": "2026-10-13",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -23247,6 +23423,11 @@
      "date": "2026-12-13",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -23312,8 +23493,8 @@
    "posted_date": "2026-12-04",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-15",
-   "times_seen": 3,
+   "last_seen": "2026-12-16",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -23349,6 +23530,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -23614,8 +23800,8 @@
    "posted_date": "2026-12-06",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -23639,6 +23825,11 @@
      "date": "2026-12-13",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -23792,8 +23983,8 @@
    "posted_date": "2026-12-03",
    "closing_date": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
-   "times_seen": 2,
+   "last_seen": "2026-12-16",
+   "times_seen": 3,
    "status": "active",
    "categories": [],
    "match_score": 50,
@@ -23822,6 +24013,11 @@
      "date": "2026-12-15",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -23841,8 +24037,8 @@
    "posted_date": "2026-11-30",
    "closing_date": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
-   "times_seen": 2,
+   "last_seen": "2026-12-16",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "watchlist"
@@ -23873,6 +24069,11 @@
      "date": "2026-12-15",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -23892,8 +24093,8 @@
    "posted_date": "2026-11-30",
    "closing_date": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [],
    "match_score": 34,
@@ -23915,6 +24116,11 @@
      "date": "2026-12-14",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -24302,8 +24508,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "unknown",
    "categories": [
     "ai_frontier",
@@ -24327,6 +24533,11 @@
      "date": "2026-12-15",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -24391,8 +24602,8 @@
    "posted_date": "2026-12-14",
    "closing_date": "2027-01-17",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "most_matched",
@@ -24417,6 +24628,11 @@
      "date": "2026-12-15",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -24690,8 +24906,8 @@
    "posted_date": "2026-11-19",
    "closing_date": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "remote_canada"
@@ -24712,6 +24928,11 @@
      "date": "2026-12-15",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -24731,8 +24952,8 @@
    "posted_date": "2026-12-02",
    "closing_date": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -24755,6 +24976,11 @@
      "date": "2026-12-15",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -24900,8 +25126,8 @@
    "posted_date": "2026-10-22",
    "closing_date": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [],
    "match_score": 68,
@@ -24920,6 +25146,11 @@
      "date": "2026-12-15",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -25149,8 +25380,8 @@
    "posted_date": "2026-12-10",
    "closing_date": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "student_track"
@@ -25171,6 +25402,11 @@
      "date": "2026-12-15",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -25190,8 +25426,8 @@
    "posted_date": "2026-11-17",
    "closing_date": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "times_seen": 1,
+   "last_seen": "2026-12-16",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "student_track"
@@ -25213,6 +25449,11 @@
      "date": "2026-12-15",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -25473,6 +25714,1972 @@
    "history": [
     {
      "date": "2026-12-15",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-rbc-summer-2027-student-researcher-design-digital-design-personal-banking",
+   "title": "Summer 2027 Student – Researcher Design, Digital Design, Personal Banking",
+   "employer": "RBC",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "Student/co-op, fixed term",
+   "seniority": "intern",
+   "role_family": "ux_research",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-15",
+   "closing_date": "2027-01-24",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "most_matched",
+    "student_track"
+   ],
+   "match_score": 87,
+   "ai_related": false,
+   "skills_tags": [
+    "UX research",
+    "HCI",
+    "prototyping",
+    "financial services"
+   ],
+   "why": "RBC names Human Computer Interaction as an eligible degree, and the work (planning studies, evaluating prototypes, synthesising findings) is what his MSc HCI thesis does, with financial-product experience on top.",
+   "eligibility_note": "Must return to school after the term, which a Dec 2027 graduation allows. Portfolio link is mandatory. Full-time 37.5 h/week in Toronto.",
+   "url": "https://to.indeed.com/aa4tkx6vdg6r",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-rbc-summer-2027-student-product-design-interaction-and-visual-digital-design-perso",
+   "title": "Summer 2027 Student – Product Design (Interaction and Visual), Digital Design, Personal Banking",
+   "employer": "RBC",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "Student/co-op",
+   "seniority": "intern",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-15",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "most_matched",
+    "student_track"
+   ],
+   "match_score": 84,
+   "ai_related": false,
+   "skills_tags": [
+    "interaction design",
+    "visual design",
+    "banking"
+   ],
+   "why": "Interaction and visual design on the same RBC Digital Design team; his nine years of UX and rules-engine work in loyalty and finance would stand out among student applicants.",
+   "eligibility_note": "Seen in search results only; deadline not confirmed, and the sister research posting closes Jan 24. Full-time summer term in Toronto.",
+   "url": "https://to.indeed.com/aal6ztbpdzlc",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-meltwater-product-designer-platform-ai",
+   "title": "Product Designer (Platform AI)",
+   "employer": "Meltwater",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "intermediate",
+   "role_family": "ai_product_design",
+   "salary_text": "CAD $100,000 to $143,000 base plus possible bonus",
+   "salary_min_cad": 100000,
+   "salary_max_cad": 143000,
+   "posted_date": "2026-12-07",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "most_matched"
+   ],
+   "match_score": 86,
+   "ai_related": true,
+   "skills_tags": [
+    "AI agents",
+    "enterprise SaaS",
+    "Figma",
+    "React",
+    "design systems"
+   ],
+   "why": "Designs AI-agent interfaces for multi-step admin tasks in enterprise SaaS and asks for 4+ years, Figma, React and design-system tools, close to his Annex Cloud work.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. The page says both hybrid and fully remote.",
+   "url": "https://startup.jobs/product-designer-meltwater-10983237",
+   "source": "startup.jobs",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-feathery-product-designer",
+   "title": "Product Designer",
+   "employer": "Feathery",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "intermediate",
+   "role_family": "ai_product_design",
+   "salary_text": "Not listed (\"competitive compensation and equity\")",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-30",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "most_matched"
+   ],
+   "match_score": 83,
+   "ai_related": true,
+   "skills_tags": [
+    "fintech",
+    "dashboards",
+    "B2B SaaS",
+    "Figma"
+   ],
+   "why": "AI operations platform for financial institutions needing dashboards, complex workflows and role-based experiences, which matches his rules-engine background; asks only 2–3 years.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Hybrid in Toronto.",
+   "url": "https://startup.jobs/product-designer-feathery-10908054",
+   "source": "startup.jobs",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-chatbase-product-designer",
+   "title": "Product Designer",
+   "employer": "Chatbase",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "onsite",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ai_product_design",
+   "salary_text": "CAD $150,000–$200,000 base plus equity",
+   "salary_min_cad": 150000,
+   "salary_max_cad": 200000,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "most_matched"
+   ],
+   "match_score": 82,
+   "ai_related": true,
+   "skills_tags": [
+    "AI agents",
+    "B2B SaaS",
+    "prototyping",
+    "front-end"
+   ],
+   "why": "AI-agent platform wanting 5+ years of B2B SaaS design and someone who can handle front-end details; he brings both.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. On-site in downtown Toronto.",
+   "url": "https://startup.jobs/product-designer-chatbase-11020589",
+   "source": "startup.jobs",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-dialpad-sr-product-designer",
+   "title": "Sr. Product Designer",
+   "employer": "Dialpad",
+   "region": "toronto",
+   "city": "Toronto (also Kitchener or Vancouver)",
+   "work_mode": "onsite",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ai_product_design",
+   "salary_text": "CAD $102,500 to $129,500 base, excluding bonus and equity",
+   "salary_min_cad": 102500,
+   "salary_max_cad": 129500,
+   "posted_date": "2026-12-04",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "most_matched"
+   ],
+   "match_score": 80,
+   "ai_related": true,
+   "skills_tags": [
+    "conversational UI",
+    "voice",
+    "AI",
+    "Figma"
+   ],
+   "why": "AI communications product asking for 5+ years, an HCI or design degree, conversational or AI experience and fluency in AI-assisted design and coding.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Listed as on-site.",
+   "url": "https://startup.jobs/sr-product-designer-dialpad-10969122",
+   "source": "startup.jobs",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-air-canada-digital-product-designer",
+   "title": "Digital Product Designer",
+   "employer": "Air Canada",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "onsite",
+   "employment_type": "full-time, temporary",
+   "seniority": "intermediate",
+   "role_family": "ux_product_design",
+   "salary_text": "Not posted by the employer",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-08",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 74,
+   "ai_related": false,
+   "skills_tags": [
+    "Figma",
+    "WCAG",
+    "agile",
+    "mobile"
+   ],
+   "why": "Asks for 3+ years, an HCI-type degree, expert Figma, WCAG knowledge and AI tools in the design workflow, all of which he has.",
+   "eligibility_note": "Full-time (the page also says temporary) and on-site; not workable alongside study.",
+   "url": "https://ca.jobrapido.com/jobpreview/731254690439757824",
+   "source": "Jobrapido",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-zip-senior-product-designer-procure-to-pay",
+   "title": "Senior Product Designer, Procure to Pay",
+   "employer": "Zip",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-18",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 77,
+   "ai_related": false,
+   "skills_tags": [
+    "procurement",
+    "enterprise SaaS"
+   ],
+   "why": "Procurement and payment workflows, the same domain as his POS and procurement product work.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://startup.jobs/senior-product-designer-procure-to-pay-theziphq-10823924",
+   "source": "startup.jobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-evercommerce-product-designer-invoice-simple-everpro",
+   "title": "Product Designer, Invoice Simple (EverPro)",
+   "employer": "EverCommerce",
+   "region": "toronto",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": null,
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-05",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 75,
+   "ai_related": false,
+   "skills_tags": [
+    "invoicing",
+    "SMB SaaS"
+   ],
+   "why": "Remote-Canada product design on an invoicing product for small businesses, close to his POS and payments work.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://startup.jobs/everpro-product-designer-invoice-simple-remote-canada-evercommerce-10699636",
+   "source": "startup.jobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-dropbox-product-designer",
+   "title": "Product Designer",
+   "employer": "Dropbox",
+   "region": "regina",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": null,
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-01",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 74,
+   "ai_related": false,
+   "skills_tags": [
+    "SaaS",
+    "product design"
+   ],
+   "why": "Mid-level product design that can be done from Regina; suits his SaaS and design-system background.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://startup.jobs/product-designer-dropbox-10912362",
+   "source": "startup.jobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-borrowell-product-designer",
+   "title": "Product Designer",
+   "employer": "Borrowell",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": null,
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-21",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 74,
+   "ai_related": false,
+   "skills_tags": [
+    "fintech"
+   ],
+   "why": "Consumer fintech product design; his loyalty and financial rules-engine work is relevant.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://uiuxjobsboard.com/job/1708626-product-designer-toronto-canada",
+   "source": "UIUXjobsboard",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-nylas-sr-product-designer",
+   "title": "Sr. Product Designer",
+   "employer": "Nylas",
+   "region": "toronto",
+   "city": "Toronto (remote)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-19",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 72,
+   "ai_related": false,
+   "skills_tags": [
+    "developer tools",
+    "SaaS"
+   ],
+   "why": "Senior design on a developer-API product listed as remote; his technical SaaS and front-end background helps.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://startup.jobs/sr-product-designer-nylas-com-10842425",
+   "source": "startup.jobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-venn-senior-product-designer",
+   "title": "Senior Product Designer",
+   "employer": "Venn",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-18",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 70,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Senior product design at a Toronto scale-up, at his experience level.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://startup.jobs/senior-product-designer-venn-ca-10826439",
+   "source": "startup.jobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-pebl-lead-product-designer-ai",
+   "title": "Lead Product Designer, AI",
+   "employer": "Pebl",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "lead",
+   "role_family": "ai_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-18",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 72,
+   "ai_related": true,
+   "skills_tags": [
+    "AI product design"
+   ],
+   "why": "Lead role focused on AI product design; a stretch on leadership but aligned with where he is heading.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://startup.jobs/lead-product-designer-ai-pebl-10816239",
+   "source": "startup.jobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-pontosense-product-design-lead-silvie",
+   "title": "Product Design Lead, Silvie",
+   "employer": "Pontosense",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "lead",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 66,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Lead version of the Pontosense design role already on the radar.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://startup.jobs/product-design-lead-silvie-pontosense-11016710",
+   "source": "startup.jobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-stack-it-recruitment-unnamed-toronto-client-senior-ux-ui-designer",
+   "title": "Senior UX/UI Designer",
+   "employer": "STACK IT Recruitment – unnamed Toronto client",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": null,
+   "seniority": "senior",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-15",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 66,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Senior UX/UI role at his level, posted yesterday through a recruiter.",
+   "eligibility_note": "Client is not named. Seen on a listing page only; the full posting was not read.",
+   "url": "https://uiuxjobsboard.com/job/1745826-senior-ux-ui-designer-toronto-canada",
+   "source": "UIUXjobsboard",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-client-posting-47879510-senior-ux-designer-contract-poste",
+   "title": "Senior UX Designer – contract posted December 8",
+   "employer": "Randstad – unnamed Toronto client, posting 47879510",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-08",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 58,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Senior UX contract at his experience level.",
+   "eligibility_note": "Contract in Toronto. Seen on a listing page only; the full posting was not read.",
+   "url": "https://www.randstad.ca/jobs/senior-ux-designer_toronto_47879510/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-stripe-product-design-intern",
+   "title": "Product Design Intern",
+   "employer": "Stripe",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-05",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 70,
+   "ai_related": false,
+   "skills_tags": [
+    "payments"
+   ],
+   "why": "Design internship at a payments company; he is an enrolled master’s student with payments-adjacent product work.",
+   "eligibility_note": "Term dates and student eligibility not confirmed. Seen on a listing page only; the full posting was not read.",
+   "url": "https://startup.jobs/product-design-intern-stripe-10704858",
+   "source": "startup.jobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-lyft-content-design-intern-summer-2027",
+   "title": "Content Design Intern (Summer 2027)",
+   "employer": "Lyft",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-09-24",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 50,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "UX-adjacent summer internship; content design is not his core, but his creative-strategy background helps.",
+   "eligibility_note": "Posted in September; confirm it is still accepting. Seen on a listing page only; the full posting was not read.",
+   "url": "https://startup.jobs/content-design-intern-summer-2027-lyft-10188306",
+   "source": "startup.jobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-klick-health-junior-art-director-summer-2027",
+   "title": "Junior Art Director, Summer 2027",
+   "employer": "Klick Health",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "internship, listed as part-time",
+   "seniority": "intern",
+   "role_family": "graphic_print",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-01",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 44,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Summer creative internship that fits his print and creative-strategist past, in health communications.",
+   "eligibility_note": "Seen in search results only. Junior creative role, not UX.",
+   "url": "https://to.indeed.com/aaprryvx7srp",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-roundball-basketball-program-assistant-graphic-design-specialist",
+   "title": "Program Assistant & Graphic Design Specialist",
+   "employer": "Roundball Basketball",
+   "region": "regina",
+   "city": "Remote",
+   "work_mode": "remote",
+   "employment_type": "part-time (12 h/week)",
+   "seniority": null,
+   "role_family": "graphic_print",
+   "salary_text": "From $19.00 per hour (12 hours per week)",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-14",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada",
+    "side_income",
+    "student_track"
+   ],
+   "match_score": 46,
+   "ai_related": false,
+   "skills_tags": [
+    "graphic design",
+    "social media"
+   ],
+   "why": "Twelve remote hours a week, about half graphic design, so it fits around a full-time MSc.",
+   "eligibility_note": "Genuine love of basketball is mandatory; half the hours are admin and customer service.",
+   "url": "https://to.indeed.com/aag9tbhpvl4y",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-shyftlabs-graphic-design-intern",
+   "title": "Graphic Design Intern",
+   "employer": "ShyftLabs",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "onsite",
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "graphic_print",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 42,
+   "ai_related": false,
+   "skills_tags": [
+    "Figma",
+    "Adobe"
+   ],
+   "why": "Figma and Adobe internship at an AI company; well below his experience but a foot in the door.",
+   "eligibility_note": "On-site in Toronto; wants students of graphic design or digital media.",
+   "url": "https://jobs.lever.co/shyftlabs/b9de405d-1a6b-401e-b093-6a6f81d1ecde",
+   "source": "Lever",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-general-dynamics-mission-systems-human-factors-engineering-analyst",
+   "title": "Human Factors Engineering Analyst",
+   "employer": "General Dynamics Mission Systems",
+   "region": "alberta",
+   "city": "Calgary",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": null,
+   "role_family": "ux_research",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-15",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 54,
+   "ai_related": false,
+   "skills_tags": [
+    "human factors"
+   ],
+   "why": "Human factors is the engineering side of HCI, so his MSc and usability background are relevant.",
+   "eligibility_note": "Seen in search results only. Defence employer, so check for security clearance or citizenship requirements.",
+   "url": "https://to.indeed.com/aac8hxqd8s4s",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-relq-technologies-pos-tester-point-of-sale-tester",
+   "title": "POS Tester (Point of Sale Tester)",
+   "employer": "RELQ Technologies",
+   "region": "regina",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "contract",
+   "seniority": "intermediate",
+   "role_family": "qa_testing",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 74,
+   "ai_related": false,
+   "skills_tags": [
+    "POS",
+    "QA",
+    "Postman",
+    "SQL",
+    "Jira",
+    "Playwright"
+   ],
+   "why": "Combines his two strongest niches, software QA and point-of-sale products, and is fully remote; asks for functional, regression, Postman, SQL and Jira testing.",
+   "eligibility_note": "The posting says both 8+ years and 3–5+ years. Immediate-start contract with hours not stated, so ask about part-time.",
+   "url": "https://to.indeed.com/aadnx6mjbd7m",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-decoda-health-senior-product-design-engineer",
+   "title": "Senior Product Design Engineer",
+   "employer": "Decoda Health",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "onsite",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ux_engineering",
+   "salary_text": "Not listed",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-30",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "most_matched"
+   ],
+   "match_score": 82,
+   "ai_related": false,
+   "skills_tags": [
+    "React",
+    "TypeScript",
+    "accessibility",
+    "rule-heavy workflows",
+    "health"
+   ],
+   "why": "Wants one person to design and build rule-heavy healthcare workflows in React with accessibility; his rules-engine UX plus React/HTML/CSS is the same mix.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. On-site in Toronto; needs proof of production React code.",
+   "url": "https://startup.jobs/senior-product-design-engineer-decoda-health-10918743",
+   "source": "startup.jobs",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-ideogram-design-engineer",
+   "title": "Design Engineer",
+   "employer": "Ideogram",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": null,
+   "role_family": "ux_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-15",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 74,
+   "ai_related": true,
+   "skills_tags": [
+    "design engineering",
+    "generative AI"
+   ],
+   "why": "Design-and-code hybrid at a Toronto AI image-generation company, which fits his UX, graphics and React mix.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://uiuxjobsboard.com/job/1747926-design-engineer-toronto-canada",
+   "source": "UIUXjobsboard",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-ashby-design-engineer-canada",
+   "title": "Design Engineer (Canada)",
+   "employer": "Ashby",
+   "region": "regina",
+   "city": "Canada",
+   "work_mode": null,
+   "employment_type": null,
+   "seniority": null,
+   "role_family": "ux_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [],
+   "match_score": 74,
+   "ai_related": false,
+   "skills_tags": [
+    "design engineering",
+    "B2B SaaS"
+   ],
+   "why": "The role \"truly expects you to design and code\" on a B2B hiring product, matching his UX plus React profile.",
+   "eligibility_note": "The page gives no city, pay, posting date or requirements.",
+   "url": "https://jobs.ashbyhq.com/ashby/85713f4a-ad14-4edd-8c56-0065f5897551",
+   "source": "Ashby",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-deloitte-software-developer-tax-legal-ai-first-team",
+   "title": "Software Developer (Tax & Legal, AI-first team)",
+   "employer": "Deloitte",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "permanent",
+   "seniority": "intermediate",
+   "role_family": "software_dev",
+   "salary_text": "$58,000 - $96,000",
+   "salary_min_cad": 58000,
+   "salary_max_cad": 96000,
+   "posted_date": "2026-12-16",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 64,
+   "ai_related": true,
+   "skills_tags": [
+    "AI coding agents",
+    "React",
+    ".NET",
+    "Azure"
+   ],
+   "why": "Posted today: full-stack work directing AI coding agents every day, with React in the stack and only 3+ years asked; complex rules-heavy tax products suit his background.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Hybrid; stack leans C#/.NET and wants hands-on full-stack experience.",
+   "url": "https://to.indeed.com/aazf7mqqr846",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-client-user-acceptance-tester-uat-tester",
+   "title": "User Acceptance Tester / UAT Tester",
+   "employer": "Randstad – unnamed Toronto client",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": null,
+   "role_family": "qa_testing",
+   "salary_text": "$39.64-58.13/hour",
+   "salary_min_cad": 82451,
+   "salary_max_cad": 120910,
+   "posted_date": "2026-12-03",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 62,
+   "ai_related": false,
+   "skills_tags": [
+    "UAT",
+    "QA"
+   ],
+   "why": "User acceptance testing sits between his QA career and his UX work.",
+   "eligibility_note": "Contract; appears on Randstad’s remote list but the work mode was not confirmed. Seen on a listing page only; the full posting was not read.",
+   "url": "https://www.randstad.ca/jobs/user-acceptance-tester-uat-tester_toronto_47855187/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-client-content-qa-aem",
+   "title": "Content QA – AEM",
+   "employer": "Randstad – unnamed Toronto client",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": null,
+   "role_family": "qa_testing",
+   "salary_text": "$37.81–$40.80/hr",
+   "salary_min_cad": 78645,
+   "salary_max_cad": 84864,
+   "posted_date": "2026-11-26",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 56,
+   "ai_related": false,
+   "skills_tags": [
+    "AEM",
+    "content QA"
+   ],
+   "why": "Web content QA that uses his testing and HTML/CSS eye.",
+   "eligibility_note": "Contract in Toronto. Seen on a listing page only; the full posting was not read.",
+   "url": "https://www.randstad.ca/jobs/content-qa-aem_toronto_47819436/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-client-intermediate-systems-testing-qa-specialist",
+   "title": "Intermediate Systems Testing/QA Specialist",
+   "employer": "Randstad – unnamed Toronto client",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "intermediate",
+   "role_family": "qa_testing",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 55,
+   "ai_related": false,
+   "skills_tags": [
+    "QA"
+   ],
+   "why": "Intermediate QA contract that his software-testing years cover.",
+   "eligibility_note": "Contract in Toronto. Seen on a listing page only; the full posting was not read.",
+   "url": "https://www.randstad.ca/jobs/intermediate-systems-testingqa-specialist_toronto_47891946/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-cgi-senior-quality-assurance-qa-analyst",
+   "title": "Senior Quality Assurance (QA) Analyst",
+   "employer": "CGI",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "qa_testing",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-20",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 52,
+   "ai_related": false,
+   "skills_tags": [
+    "QA"
+   ],
+   "why": "Senior QA role in the field where he started.",
+   "eligibility_note": "Seen in search results only. Full-time role; not workable alongside full-time study.",
+   "url": "https://to.indeed.com/aaln4krgptj4",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-wevend-systems-analyst-quality-assurance-and-certification",
+   "title": "Systems Analyst, Quality Assurance and Certification",
+   "employer": "WEVEND",
+   "region": "toronto",
+   "city": "North York",
+   "work_mode": null,
+   "employment_type": "permanent",
+   "seniority": null,
+   "role_family": "qa_testing",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-03",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 52,
+   "ai_related": false,
+   "skills_tags": [
+    "QA",
+    "certification"
+   ],
+   "why": "QA and certification work that could draw on his testing and POS background.",
+   "eligibility_note": "Seen in search results only. Full-time role; not workable alongside full-time study.",
+   "url": "https://to.indeed.com/aabpfzxljwq9",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-randstad-unnamed-edmonton-client-senior-test-analyst-remote-alberta",
+   "title": "Senior Test Analyst – Remote Alberta",
+   "employer": "Randstad – unnamed Edmonton client",
+   "region": "alberta",
+   "city": "Edmonton (remote within Alberta)",
+   "work_mode": "remote",
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "qa_testing",
+   "salary_text": "$63–79/hr (incl.)",
+   "salary_min_cad": 131040,
+   "salary_max_cad": 164320,
+   "posted_date": "2026-12-08",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 58,
+   "ai_related": false,
+   "skills_tags": [
+    "QA",
+    "test analysis"
+   ],
+   "why": "Well-paid remote testing contract in his original field.",
+   "eligibility_note": "Listed as remote within Alberta, so living in Regina may rule it out. Seen on a listing page only; the full posting was not read.",
+   "url": "https://www.randstad.ca/jobs/senior-test-analyst-remote-alberta_edmonton_47880415/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-client-senior-software-developer-react-and-next-js-portal",
+   "title": "Senior Software Developer – React and Next.js portal",
+   "employer": "Randstad – unnamed Toronto client",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "frontend_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-19",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 54,
+   "ai_related": false,
+   "skills_tags": [
+    "React",
+    "Next.js"
+   ],
+   "why": "React/Next.js portal build, his preferred front-end stack.",
+   "eligibility_note": "Senior engineering contract. Seen on a listing page only; the full posting was not read.",
+   "url": "https://www.randstad.ca/jobs/senior-software-developer_toronto_47786703/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-client-senior-software-developer-full-stack-and-front-end",
+   "title": "Senior Software Developer – full-stack and front-end, posted December 2",
+   "employer": "Randstad – unnamed Toronto client",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-02",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 46,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Contract with a front-end share; seniority as an engineer is the gap.",
+   "eligibility_note": "Senior engineering contract. Seen on a listing page only; the full posting was not read.",
+   "url": "https://www.randstad.ca/jobs/senior-software-developer_toronto_47851001/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-clear-prism-full-stack-developer",
+   "title": "Full Stack Developer",
+   "employer": "Clear Prism",
+   "region": "toronto",
+   "city": "Oakville",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": null,
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 50,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Small-firm full-stack contract; worth checking for a React front end.",
+   "eligibility_note": "Seen in search results only; stack and work mode not confirmed.",
+   "url": "https://to.indeed.com/aazf2ltnwpwy",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-cooper-equipment-rentals-senior-full-stack-developer-ai-cloud-applications",
+   "title": "Senior Full Stack Developer – AI & Cloud Applications",
+   "employer": "Cooper Equipment Rentals",
+   "region": "alberta",
+   "city": "Calgary",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "software_dev",
+   "salary_text": "$90,000.00 - $120,000.00 annually",
+   "salary_min_cad": 90000,
+   "salary_max_cad": 120000,
+   "posted_date": "2026-12-14",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 52,
+   "ai_related": true,
+   "skills_tags": [
+    "React",
+    "TypeScript",
+    "LLM APIs",
+    "Azure"
+   ],
+   "why": "Builds AI features with React and TypeScript using Claude and ChatGPT daily, working directly with business users.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Hybrid in Calgary; wants 5+ years of production full-stack. Must live in Canada and be entitled to work.",
+   "url": "https://to.indeed.com/aa8mxf6jgsx8",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-helm-operations-software-senior-software-developer-admiral",
+   "title": "Senior Software Developer (Admiral)",
+   "employer": "Helm Operations Software",
+   "region": "regina",
+   "city": "Remote (Canada or US)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ai_engineering",
+   "salary_text": "$95,000.00-$130,000.00 per year",
+   "salary_min_cad": 95000,
+   "salary_max_cad": 130000,
+   "posted_date": "2026-11-26",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada",
+    "watchlist"
+   ],
+   "match_score": 38,
+   "ai_related": true,
+   "skills_tags": [
+    "AI agents",
+    "MCP",
+    "C#",
+    "Vue"
+   ],
+   "why": "Remote role building an AI agent inside an enterprise product; useful as a picture of what agentic product teams ask for.",
+   "eligibility_note": "Needs 7+ years full-stack with strong C#/.NET, which he does not have.",
+   "url": "https://to.indeed.com/aazmck2x4ys7",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-shyftlabs-ai-engineer-intern",
+   "title": "AI Engineer Intern",
+   "employer": "ShyftLabs",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "ai_engineering",
+   "salary_text": "$20-$30 per hour (CAD)",
+   "salary_min_cad": 41600,
+   "salary_max_cad": 62400,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [
+    "ai_frontier",
+    "student_track"
+   ],
+   "match_score": 58,
+   "ai_related": true,
+   "skills_tags": [
+    "Python",
+    "LLM",
+    "RAG",
+    "prompt engineering"
+   ],
+   "why": "Student role wanting one built LLM-powered or agentic app; his thesis search tool is that kind of project.",
+   "eligibility_note": "Needs strong Python and a CS-type degree; about three days a week in the Toronto office. Term not stated.",
+   "url": "https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd",
+   "source": "Lever",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-shyftlabs-associate-ai-engineer",
+   "title": "Associate AI Engineer",
+   "employer": "ShyftLabs",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "junior",
+   "role_family": "ai_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [
+    "ai_frontier",
+    "grad_2027_pipeline"
+   ],
+   "match_score": 46,
+   "ai_related": true,
+   "skills_tags": [
+    "AI engineering"
+   ],
+   "why": "Entry-level AI engineering role to track for a Jan 2028 start.",
+   "eligibility_note": "Full-time role; not workable alongside full-time study. Seen on a listing page only; the full posting was not read.",
+   "url": "https://jobs.lever.co/shyftlabs/1a665cf5-1f3f-4610-be00-b46ffa13a675",
+   "source": "Lever",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-symplistic-ai-ai-software-engineer-12-month-co-op",
+   "title": "AI Software Engineer – 12 Month Co-op",
+   "employer": "symplistic.ai",
+   "region": "toronto",
+   "city": "Vaughan",
+   "work_mode": "hybrid",
+   "employment_type": "co-op",
+   "seniority": "intern",
+   "role_family": "ai_engineering",
+   "salary_text": "$21.00-$23.00 per hour",
+   "salary_min_cad": 43680,
+   "salary_max_cad": 47840,
+   "posted_date": "2026-11-18",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "student_track"
+   ],
+   "match_score": 48,
+   "ai_related": true,
+   "skills_tags": [
+    "AI agents",
+    "RAG",
+    "TypeScript",
+    "Python"
+   ],
+   "why": "Builds and evaluates enterprise AI agents and retrieval systems, close to his AI-search thesis topic.",
+   "eligibility_note": "Full-time January–December 2027, must be a university-recognised 12-month co-op in a closely related program, and about three days a week in Vaughan.",
+   "url": "https://to.indeed.com/aabhhgx2k2d6",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-bmo-software-developer-summer-2027-co-op-internship-4-months",
+   "title": "Software Developer, Summer 2027 (Co-op/Internship) – 4 Months",
+   "employer": "BMO",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "co-op/internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": "CAD 55,500 to 120,000",
+   "salary_min_cad": 55500,
+   "salary_max_cad": 120000,
+   "posted_date": "2026-11-30",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 58,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Four-month bank developer term (May 3 to Aug 13, 2027) that fits inside his MSc and his finance-product background.",
+   "eligibility_note": "Must be returning to studies. Last confirmed on LinkedIn around Nov 30, so check it is still open.",
+   "url": "https://jobpilot.suxrobgm.net/jobs/software-developer-summer-2027-co-op-internship-4-months-at-bmo-b07fbf",
+   "source": "JobPilot",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-soti-software-developer-intern-summer-2027-12-months",
+   "title": "Software Developer Intern (Summer 2027, 12 months)",
+   "employer": "SOTI",
+   "region": "toronto",
+   "city": "Mississauga",
+   "work_mode": "hybrid",
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 48,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Enterprise mobility software internship starting May 2027.",
+   "eligibility_note": "Twelve months from May 2027 runs past his December 2027 graduation. Seen on a listing page only; the full posting was not read.",
+   "url": "https://coopconnected.ca/jobs/soti-software-developer-intern-summer-2027-12-months-mississauga/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-rivian-and-volkswagen-group-technologies-software-engineering-intern-applications-",
+   "title": "Software Engineering Intern – Applications (Summer 2027)",
+   "employer": "Rivian and Volkswagen Group Technologies",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 50,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Application-side software internship for summer 2027.",
+   "eligibility_note": "Student program requirements not confirmed. Seen on a listing page only; the full posting was not read.",
+   "url": "https://coopconnected.ca/jobs/rivian-and-volkswagen-group-technologies-software-engineering-intern-applications-summer-2027-toronto/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-lyft-software-engineer-intern-fullstack-summer-2027-toronto",
+   "title": "Software Engineer Intern, Fullstack (Summer 2027 – Toronto)",
+   "employer": "Lyft",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": "hybrid",
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 48,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Full-stack summer internship; the Lyft UX research internship already tracked is the better fit.",
+   "eligibility_note": "Likely competitive and aimed at CS students. Seen on a listing page only; the full posting was not read.",
+   "url": "https://coopconnected.ca/jobs/lyft-software-engineer-intern-fullstack-summer-2027-toronto-toronto/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-helcim-software-intern",
+   "title": "Software Intern",
+   "employer": "Helcim",
+   "region": "alberta",
+   "city": "Calgary",
+   "work_mode": null,
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-03",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 56,
+   "ai_related": false,
+   "skills_tags": [
+    "payments",
+    "POS"
+   ],
+   "why": "Internship at a Calgary payments and POS company, a direct match for his POS product background.",
+   "eligibility_note": "Term and stack not confirmed. Seen on a listing page only; the full posting was not read.",
+   "url": "https://csjobs.ca/jobs/1785133/software-intern-at-helcim",
+   "source": "csjobs.ca",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-black-diamond-group-software-engineer-intern",
+   "title": "Software Engineer Intern",
+   "employer": "Black Diamond Group",
+   "region": "alberta",
+   "city": "Calgary",
+   "work_mode": null,
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-05",
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 48,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Student software role at the parent of LodgeLink, whose UX/UI opening is already on the radar.",
+   "eligibility_note": "Term and stack not confirmed. Seen on a listing page only; the full posting was not read.",
+   "url": "https://csjobs.ca/jobs/1840100/software-engineer-intern-at-black-diamond-group",
+   "source": "csjobs.ca",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-saskatchewan-liquor-gaming-authority-slga-programmer-analyst-it-application",
+   "title": "Programmer Analyst (IT Application)",
+   "employer": "Saskatchewan Liquor & Gaming Authority (SLGA)",
+   "region": "regina",
+   "city": "Regina",
+   "work_mode": null,
+   "employment_type": null,
+   "seniority": null,
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [],
+   "match_score": 48,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Regina public-sector application role; a local employer worth knowing for 2028.",
+   "eligibility_note": "Page could not be opened, so posting date, deadline and stack are unknown.",
+   "url": "https://www.careerbeacon.com/en/job-9/3870989/saskatchewan-liquor-gaming-authority-slga/programmer-analyst-it-application/regina-sk",
+   "source": "CareerBeacon",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-16",
      "event": "first_seen",
      "note": "Daily scan"
     }
