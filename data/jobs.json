@@ -3,7 +3,7 @@
   "schema_version": 1,
   "name": "Job Radar — Regina · Toronto · Alberta",
   "created": "2026-11-23",
-  "last_run": "2026-12-16",
+  "last_run": "2026-12-17",
   "timezone": "America/Regina",
   "schedule": "Daily 06:40 America/Regina",
   "profile_summary": "UX/Product designer, 9 yrs (Software QA → UX/UI). Enterprise SaaS, loyalty/financial rules engines, POS/procurement, design systems, Figma + React/HTML/CSS. MSc HCI (University of Regina, thesis: AI-assisted search for students with dyslexia), graduating Dec 2027. Past: VFX rotoscoping lead + instructor, creative strategist/print.",
@@ -890,6 +890,41 @@
     ]
    },
    "notes": "49 new (23 design + 26 dev): RBC Digital Design summer 2027 research and product design student roles, Meltwater Platform AI, Feathery, Chatbase and Dialpad product design, Decoda Health design engineer, remote POS tester contract, Deloitte AI-first developer. Indeed was down early and rate-limited late."
+  },
+  {
+   "date": "2026-12-17",
+   "run_type": "daily",
+   "new": 42,
+   "seen_again": 18,
+   "closed_today": 0,
+   "active_by_region": {
+    "regina": 83,
+    "toronto": 257,
+    "alberta": 96
+   },
+   "new_by_region": {
+    "regina": 9,
+    "toronto": 20,
+    "alberta": 13
+   },
+   "ai_related_share_active": 0.358,
+   "coverage": {
+    "worked": [
+     "Web search: 31 queries (11 design, 16 dev, 4 covering both tracks). No Indeed connector searches ran",
+     "Listing pages read: Built In Calgary (UX, full-stack), Indeed public results pages for Regina developer jobs and Alberta UX, uiuxjobsboard remote Canada, TestDevJobs Canada, CoopConnected summer 2027, Randstad UX, findmejobs.co Regina",
+     "Single postings read: iQmetrix, Top Hat, Applied Systems, Speer, GitLab, Krux, Precision AI, Postmedia, Fabric Health, FabStation, WBM, two OpenTrain AI gigs"
+    ],
+    "blocked_or_thin": [
+     "The Indeed connector would not load its tools all run, so none of the planned connector searches happened. Jobs marked Indeed came from two public results pages",
+     "Two Toronto Built In pages and the Calgary front-end page were October copies, so their jobs were left out. Toronto design and front-end coverage is thin today",
+     "Page fetches that needed an approval nobody was there to give: Jobber, Robots & Pencils, Wealthsimple and Cohere boards, and the BMO, Scotiabank, TripArc, Khan Academy, Miratech, First National and Solink postings. Those new jobs rest on listing pages",
+     "FCC posted a Senior Full-stack Developer, AgExpert Accounting, in Regina on Dec 16 (seen on findmejobs.co). No direct posting link was found, so it is not in the ledger",
+     "The Väderstad careers page (tried twice) and the Paradigm page hit the fetch service's rate limit. CareerBeacon and eluta would not load",
+     "Most existing jobs were not re-checked today. uiuxjobsboard marks its Kanopi, Zensurance and Robots & Pencils UX/UI listings as expired; the employers' own pages were not checked, so their status is unchanged",
+     "Not reached directly: SGI, SaskTel, SaskPower, SaskEnergy, ISC, CAA SK, Cameco, City of Regina, U of R, SRC, Government of Alberta, Ontario Public Service and City of Toronto boards"
+    ]
+   },
+   "notes": "42 new (16 design + 26 dev): iQmetrix Senior UX Designer in Regina (retail/POS), Top Hat Product Designer, Scotiabank UX co-op summer 2027, Precision AI full-stack in Calgary, Postmedia QA. BMO developer co-ops close Dec 27. Indeed connector was down all run."
   }
  ],
  "market_signals": [
@@ -4485,9 +4520,9 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-23",
-   "times_seen": 1,
-   "status": "likely_closed",
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
+   "status": "active",
    "categories": [],
    "match_score": 72,
    "ai_related": false,
@@ -4507,6 +4542,11 @@
      "date": "2026-12-14",
      "event": "likely_closed",
      "note": "not seen for 21+ days"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "status: likely_closed -> active"
     }
    ]
   },
@@ -4526,9 +4566,9 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-24",
-   "times_seen": 1,
-   "status": "likely_closed",
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
+   "status": "active",
    "categories": [],
    "match_score": 70,
    "ai_related": false,
@@ -4555,6 +4595,11 @@
      "date": "2026-12-15",
      "event": "likely_closed",
      "note": "not seen for 21+ days"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "status: likely_closed -> active"
     }
    ]
   },
@@ -4686,8 +4731,8 @@
    "posted_date": "2026-09-11",
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-16",
-   "times_seen": 5,
+   "last_seen": "2026-12-17",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "grad_2027_pipeline",
@@ -4733,6 +4778,11 @@
     },
     {
      "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-17",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -5580,9 +5630,9 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-24",
-   "times_seen": 1,
-   "status": "likely_closed",
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
+   "status": "active",
    "categories": [
     "most_matched"
    ],
@@ -5613,6 +5663,11 @@
      "date": "2026-12-15",
      "event": "likely_closed",
      "note": "not seen for 21+ days"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "status: likely_closed -> active"
     }
    ]
   },
@@ -12685,8 +12740,8 @@
    "posted_date": "2026-10-24",
    "closing_date": "2027-01-22",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
-   "times_seen": 2,
+   "last_seen": "2026-12-17",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "watchlist"
@@ -12713,6 +12768,11 @@
     },
     {
      "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-17",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -14224,8 +14284,8 @@
    "posted_date": "2026-11-06",
    "closing_date": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-16",
-   "times_seen": 19,
+   "last_seen": "2026-12-17",
+   "times_seen": 20,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -14338,6 +14398,11 @@
     },
     {
      "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-17",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -16724,8 +16789,8 @@
    "posted_date": "2026-11-30",
    "closing_date": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "times_seen": 2,
+   "last_seen": "2026-12-17",
+   "times_seen": 3,
    "status": "active",
    "categories": [],
    "match_score": 52,
@@ -16749,6 +16814,11 @@
     },
     {
      "date": "2026-12-03",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-17",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -16923,8 +16993,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-06",
-   "times_seen": 5,
+   "last_seen": "2026-12-17",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -16966,6 +17036,11 @@
     },
     {
      "date": "2026-12-06",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-17",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -20766,8 +20841,8 @@
    "posted_date": "2026-11-17",
    "closing_date": "2027-01-17",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-16",
-   "times_seen": 2,
+   "last_seen": "2026-12-17",
+   "times_seen": 3,
    "status": "active",
    "categories": [],
    "match_score": 60,
@@ -20793,6 +20868,11 @@
     },
     {
      "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-17",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -20856,8 +20936,8 @@
    "posted_date": "2026-11-17",
    "closing_date": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "times_seen": 2,
+   "last_seen": "2026-12-17",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "remote_canada"
@@ -20884,6 +20964,11 @@
     },
     {
      "date": "2026-12-15",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-17",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -21380,8 +21465,8 @@
    "posted_date": "2026-12-02",
    "closing_date": "2027-01-31",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-16",
-   "times_seen": 3,
+   "last_seen": "2026-12-17",
+   "times_seen": 4,
    "status": "active",
    "categories": [],
    "match_score": 30,
@@ -21411,6 +21496,11 @@
     },
     {
      "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-17",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -21737,8 +21827,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "times_seen": 1,
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "remote_canada"
@@ -21762,6 +21852,11 @@
      "date": "2026-12-10",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -26388,8 +26483,8 @@
    "posted_date": "2026-12-08",
    "closing_date": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "times_seen": 1,
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
    "status": "active",
    "categories": [],
    "match_score": 58,
@@ -26405,6 +26500,11 @@
      "date": "2026-12-16",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -26464,8 +26564,8 @@
    "posted_date": "2026-09-24",
    "closing_date": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "times_seen": 1,
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "student_track"
@@ -26483,6 +26583,11 @@
      "date": "2026-12-16",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -26500,10 +26605,10 @@
    "salary_min_cad": null,
    "salary_max_cad": null,
    "posted_date": "2026-12-01",
-   "closing_date": null,
+   "closing_date": "2027-01-31",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "times_seen": 1,
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "student_track"
@@ -26521,6 +26626,11 @@
      "date": "2026-12-16",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "closing_date: None -> 2027-01-31"
     }
    ]
   },
@@ -27472,8 +27582,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "times_seen": 1,
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "student_track"
@@ -27491,6 +27601,11 @@
      "date": "2026-12-16",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -27510,8 +27625,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "times_seen": 1,
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "student_track"
@@ -27529,6 +27644,11 @@
      "date": "2026-12-16",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -27548,8 +27668,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "times_seen": 1,
+   "last_seen": "2026-12-17",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "student_track"
@@ -27567,6 +27687,11 @@
      "date": "2026-12-16",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-17",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -27680,6 +27805,1738 @@
    "history": [
     {
      "date": "2026-12-16",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-iqmetrix-senior-ux-designer-product-vision-experience",
+   "title": "Senior UX Designer – Product Vision & Experience",
+   "employer": "iQmetrix",
+   "region": "regina",
+   "city": "Regina",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ai_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "most_matched",
+    "watchlist"
+   ],
+   "match_score": 92,
+   "ai_related": true,
+   "skills_tags": [
+    "Enterprise UX",
+    "POS/retail",
+    "AI prototyping",
+    "Git",
+    "React",
+    "Design systems"
+   ],
+   "why": "Telecom-retail and POS software is the same territory as his POS/procurement work, and it asks for AI-built prototypes, Git, React and design-system knowledge. A Regina hybrid office makes it the closest local match on the radar.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Posting date is not shown; the page read was a copy from Dec 11, and the job was still on a Regina results page today. Wants a portfolio that includes a working AI-made prototype.",
+   "url": "https://ca.indeed.com/viewjob?jk=fceff2b938c47761",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-v-derstad-full-stack-software-developer",
+   "title": "Full-Stack Software Developer",
+   "employer": "Väderstad",
+   "region": "regina",
+   "city": "Regina",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-08",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 54,
+   "ai_related": false,
+   "skills_tags": [
+    "Full-stack"
+   ],
+   "why": "A local Regina product-software team, so it is worth checking how much of the work is front-end React/HTML/CSS.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Stack and years required are not confirmed because the careers page could not be read.",
+   "url": "https://vaderstad.wd3.myworkdayjobs.com/en-US/External_Careers/job/Full-stack-Software-Developer_JR101495",
+   "source": "Väderstad careers",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-wbm-technologies-ai-automation-software-engineer",
+   "title": "AI Automation & Software Engineer",
+   "employer": "WBM Technologies",
+   "region": "regina",
+   "city": "Regina",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "ai_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 55,
+   "ai_related": true,
+   "skills_tags": [
+    "LLM",
+    "n8n",
+    "TypeScript",
+    "Python",
+    "Azure"
+   ],
+   "why": "Agent workflows, prompt engineering and TypeScript overlap with his AI-assisted building, in a Regina office.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Asks for 5+ years in software, automation or data engineering plus Python and Azure. Posting date not shown; the page read was an October copy, but the job was still on a Regina results page today.",
+   "url": "https://ca.indeed.com/viewjob?jk=dfc708e86e6e4a76",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-paradigm-consulting-developer",
+   "title": "Developer",
+   "employer": "Paradigm Consulting",
+   "region": "regina",
+   "city": "Regina",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 46,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Regina consulting firm hiring locally; worth opening to see whether the stack is web or front-end.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Stack and posting date unknown.",
+   "url": "https://ca.indeed.com/viewjob?jk=bbc19da9411eefa6",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-varicent-senior-software-development-engineer-in-test",
+   "title": "Senior Software Development Engineer in Test",
+   "employer": "Varicent",
+   "region": "regina",
+   "city": "Regina (remote)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "qa_testing",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 58,
+   "ai_related": false,
+   "skills_tags": [
+    "Test automation",
+    "Rules engines"
+   ],
+   "why": "Varicent makes incentive-compensation software, close to the reward and tier rules engines he has worked on, and the role draws on his QA start.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Senior test-engineering role; coding depth and posting date not confirmed.",
+   "url": "https://ca.indeed.com/viewjob?jk=30fc01abb2031f7e",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-apply-ui-designer-contract-remote-canada",
+   "title": "UI Designer (contract, remote Canada)",
+   "employer": "APPLY",
+   "region": "regina",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "contract",
+   "seniority": "mid",
+   "role_family": "ux_product_design",
+   "salary_text": "$90,000–$120,000",
+   "salary_min_cad": 90000,
+   "salary_max_cad": 120000,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada",
+    "side_income"
+   ],
+   "match_score": 62,
+   "ai_related": false,
+   "skills_tags": [
+    "UI design",
+    "Figma"
+   ],
+   "why": "Remote UI contract he could do from Regina, using his Figma and design-system work.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Weekly hours are not stated, so check they fit around full-time study.",
+   "url": "https://uiuxjobsboard.com/job/1668026-remote-canada-ui-designer",
+   "source": "uiuxjobsboard",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-khan-academy-senior-quality-analyst-khan-kids-12-month-contract",
+   "title": "Senior Quality Analyst, Khan Kids – 12-month contract",
+   "employer": "Khan Academy",
+   "region": "regina",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "qa_testing",
+   "salary_text": "$55/hour (currency not stated)",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 68,
+   "ai_related": false,
+   "skills_tags": [
+    "QA",
+    "EdTech"
+   ],
+   "why": "Combines his QA career with early-reading edtech, close to his dyslexia and reading research.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. 40 hours a week, so it clashes with full-time study. Pay currency is not stated.",
+   "url": "https://testdevjobs.com/job/khan-academy-senior-quality-analyst-khan-kids-12-month-contract-40-hours-week-55-hour-29929/",
+   "source": "TestDevJobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-opentrain-ai-unnamed-client-ai-trainer-swe-code-evaluation",
+   "title": "AI Trainer – SWE Code Evaluation",
+   "employer": "OpenTrain AI (unnamed client)",
+   "region": "regina",
+   "city": "Remote (Canada eligible)",
+   "work_mode": "remote",
+   "employment_type": "part-time contract",
+   "seniority": "mid",
+   "role_family": "ai_training_eval",
+   "salary_text": "US$60–$120/hour (platform estimate)",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-09",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada",
+    "side_income",
+    "student_track"
+   ],
+   "match_score": 48,
+   "ai_related": true,
+   "skills_tags": [
+    "AI training",
+    "Python",
+    "Code review"
+   ],
+   "why": "Under 20 hours a week and flexible, so the schedule suits a full-time student.",
+   "eligibility_note": "Asks for paid AI-training experience and strong Python plus a second language, which is a stretch for his CV. Paid per accepted task.",
+   "url": "https://www.opentrain.ai/jobs/software-engineering-ai-training-evaluator--cmw9gepxl00k508l8bthv1e3m/",
+   "source": "OpenTrain AI",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-opentrain-ai-us-and-canada-listing-senior-software-engineer-part-time-ai-evaluation",
+   "title": "Senior Software Engineer, Part-Time AI Evaluation",
+   "employer": "OpenTrain AI – US and Canada listing",
+   "region": "regina",
+   "city": "Remote (Canada eligible)",
+   "work_mode": "remote",
+   "employment_type": "part-time contract",
+   "seniority": "senior",
+   "role_family": "ai_training_eval",
+   "salary_text": "$100–$150/hour (currency not stated)",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-11",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada",
+    "side_income"
+   ],
+   "match_score": 42,
+   "ai_related": true,
+   "skills_tags": [
+    "AI evaluation",
+    "TypeScript"
+   ],
+   "why": "Flexible contract work reviewing AI-written code, with TypeScript/JavaScript accepted.",
+   "eligibility_note": "Asks for 5+ years of hands-on software engineering and 20+ hours a week. The page read was a Nov 20 copy.",
+   "url": "https://freehire.me/jobs/senior-software-engineer-part-time-ai-evaluation-remote-united-states-and-canada-opentrain-ai-enhtmffv",
+   "source": "freehire",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-top-hat-product-designer",
+   "title": "Product Designer",
+   "employer": "Top Hat",
+   "region": "toronto",
+   "city": "Toronto (remote Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-23",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "most_matched",
+    "remote_canada",
+    "watchlist"
+   ],
+   "match_score": 90,
+   "ai_related": true,
+   "skills_tags": [
+    "EdTech",
+    "WCAG 2.1 AA",
+    "Design systems",
+    "React",
+    "AI tools"
+   ],
+   "why": "EdTech with WCAG 2.1 AA, design-system upkeep, AI design tools and React prototyping in one role, which lines up with his HCI thesis and his Figma-to-code skills.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Asks for 2–4 years of experience, so his 9 may read as senior.",
+   "url": "https://ixdf.org/jobs/product-designer-remote-5k4iji",
+   "source": "IxDF",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-applied-systems-ux-designer-ezlynx-product-team",
+   "title": "UX Designer – EZLynx product team",
+   "employer": "Applied Systems",
+   "region": "toronto",
+   "city": "Remote (Canada, incl. Saskatchewan)",
+   "work_mode": "remote or hybrid",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "ux_product_design",
+   "salary_text": "CA$100,000–$140,000 per year (incl. variable)",
+   "salary_min_cad": 100000,
+   "salary_max_cad": 140000,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "most_matched",
+    "remote_canada"
+   ],
+   "match_score": 82,
+   "ai_related": false,
+   "skills_tags": [
+    "B2B SaaS",
+    "Insurtech",
+    "Figma",
+    "UX research"
+   ],
+   "why": "B2B SaaS UX for insurance workflows at 3–5+ years, with research and Figma, and the posting names Saskatchewan as an eligible province.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. First listed in the autumn and reposted, so apply only after checking it is still taking applications.",
+   "url": "https://ixdf.org/jobs/ux-designer-remote-magvwm",
+   "source": "IxDF",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-scotiabank-canadian-banking-ux-product-design-internship-co-op-summer-2027",
+   "title": "Canadian Banking – UX/Product Design Internship/Co-op – Summer 2027",
+   "employer": "Scotiabank",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "grad_2027_pipeline",
+    "most_matched",
+    "student_track"
+   ],
+   "match_score": 82,
+   "ai_related": false,
+   "skills_tags": [
+    "Banking",
+    "Product design",
+    "Co-op"
+   ],
+   "why": "Summer banking UX placement that fits between his MSc terms and builds on his financial rules-engine work.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Confirm co-op or returning-student rules and the term length. The winter 2027 version of this posting has already closed.",
+   "url": "https://coopconnected.ca/jobs/scotiabank-canadian-banking-ux-product-design-internship-co-op-summer-toronto/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-speer-technologies-product-designer",
+   "title": "Product Designer",
+   "employer": "Speer Technologies",
+   "region": "toronto",
+   "city": "Toronto (remote Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "junior-mid",
+   "role_family": "ux_product_design",
+   "salary_text": "CAD $50,000 to $70,000 per year",
+   "salary_min_cad": 50000,
+   "salary_max_cad": 70000,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 62,
+   "ai_related": false,
+   "skills_tags": [
+    "Figma",
+    "Design systems",
+    "Web"
+   ],
+   "why": "Remote agency role built on Figma components and design systems, both daily tools for him.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Aimed at about 2 years of experience, with pay to match.",
+   "url": "https://ixdf.org/jobs/product-designer-remote-frriyj",
+   "source": "IxDF",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-instacart-senior-product-designer",
+   "title": "Senior Product Designer",
+   "employer": "Instacart",
+   "region": "toronto",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ux_product_design",
+   "salary_text": "$171,000–$180,500 CAD",
+   "salary_min_cad": 171000,
+   "salary_max_cad": 180500,
+   "posted_date": "2026-11-23",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 68,
+   "ai_related": false,
+   "skills_tags": [
+    "Product design",
+    "Retail"
+   ],
+   "why": "Senior remote product role where his POS, retail and loyalty background is relevant.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible.",
+   "url": "https://uiuxjobsboard.com/job/1692926-remote-canada-senior-product-designer",
+   "source": "uiuxjobsboard",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-evercommerce-graphic-designer",
+   "title": "Graphic Designer",
+   "employer": "EverCommerce",
+   "region": "toronto",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "graphic_print",
+   "salary_text": "$55,000–$65,000 CAD",
+   "salary_min_cad": 55000,
+   "salary_max_cad": 65000,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 50,
+   "ai_related": false,
+   "skills_tags": [
+    "Graphic design",
+    "SaaS"
+   ],
+   "why": "Remote in-house graphic role at a SaaS group, in line with his print and creative background.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible.",
+   "url": "https://uiuxjobsboard.com/job/1737926-remote-canada-graphic-designer",
+   "source": "uiuxjobsboard",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-client-junior-ux-designer-contract-posted-october-22",
+   "title": "Junior UX Designer – contract posted October 22",
+   "employer": "Randstad – unnamed Toronto client",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "junior",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-10-22",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 54,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Junior public listing that his UX experience clearly covers.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Posted about eight weeks ago, so it may be filled.",
+   "url": "https://www.randstad.ca/jobs/junior-ux-designer_toronto_47644696/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-klick-health-junior-designer-summer-2027",
+   "title": "Junior Designer, Summer 2027",
+   "employer": "Klick Health",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "graphic_print",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": "2027-01-31",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 48,
+   "ai_related": false,
+   "skills_tags": [
+    "Health",
+    "Visual design"
+   ],
+   "why": "Summer agency design placement in health, which fits between MSc terms and uses his visual design background.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Confirm student eligibility and work location.",
+   "url": "https://coopconnected.ca/jobs/klick-health-junior-designer-summer-2027-toronto/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-triparc-senior-qa-automation-developer-ai-testing-agents",
+   "title": "Senior QA Automation Developer, AI Testing Agents",
+   "employer": "TripArc",
+   "region": "toronto",
+   "city": "Canada",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "qa_testing",
+   "salary_text": "CA$120,000–140,000",
+   "salary_min_cad": 120000,
+   "salary_max_cad": 140000,
+   "posted_date": "2026-12-17",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 66,
+   "ai_related": true,
+   "skills_tags": [
+    "QA automation",
+    "AI agents"
+   ],
+   "why": "Building AI agents that test software joins his QA start with his current agentic work.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Senior automation role; check the coding depth. The parent, Range Group, lists the same job.",
+   "url": "https://testdevjobs.com/job/trip-arc-senior-qa-automation-developer-ai-testing-agents-30725/",
+   "source": "TestDevJobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-postmedia-network-inc-quality-assurance-engineer-full-stack-mobile-web-api-and-sal",
+   "title": "Quality Assurance Engineer – Full Stack, Mobile, Web, API and Salesforce",
+   "employer": "Postmedia Network Inc.",
+   "region": "toronto",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "qa_testing",
+   "salary_text": "Base $70,000 to $80,000",
+   "salary_min_cad": 70000,
+   "salary_max_cad": 80000,
+   "posted_date": "2026-12-04",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 70,
+   "ai_related": false,
+   "skills_tags": [
+    "QA",
+    "Playwright",
+    "Cypress",
+    "API testing"
+   ],
+   "why": "Remote QA across web, mobile and API at 4+ years, a direct return to his first career.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Expects hands-on Playwright/Cypress/Selenium and Appium.",
+   "url": "https://builtincalgary.org/job/quality-assurance-engineer-full-stack-mobile-web-api-salesforce/12824484",
+   "source": "Built In",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-miratech-quality-assurance-engineer-conversational-ai-voice-testing",
+   "title": "Quality Assurance Engineer – Conversational AI & Voice Testing",
+   "employer": "Miratech",
+   "region": "toronto",
+   "city": "Canada",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "qa_testing",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-26",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 62,
+   "ai_related": true,
+   "skills_tags": [
+    "QA",
+    "Conversational AI"
+   ],
+   "why": "Testing conversational AI uses both his QA experience and his UX-for-AI focus.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. City not shown.",
+   "url": "https://testdevjobs.com/job/miratech-quality-assurance-engineer-conversational-ai-and-voice-testing-29476/",
+   "source": "TestDevJobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-td-quality-engineer-ii-aws-claims-ai",
+   "title": "Quality Engineer II – AWS Claims AI",
+   "employer": "TD",
+   "region": "toronto",
+   "city": "Canada",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "qa_testing",
+   "salary_text": "CA$81,600–115,200",
+   "salary_min_cad": 81600,
+   "salary_max_cad": 115200,
+   "posted_date": "2026-12-16",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 54,
+   "ai_related": true,
+   "skills_tags": [
+    "QA",
+    "AWS",
+    "Insurance"
+   ],
+   "why": "QA on an AI claims product at a bank, matching his testing and financial-rules background.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. AWS depth likely matters.",
+   "url": "https://testdevjobs.com/job/td-quality-engineer-ii-aws-claims-ai-30673/",
+   "source": "TestDevJobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-first-national-financial-lp-software-test-engineer-ii",
+   "title": "Software Test Engineer II",
+   "employer": "First National Financial LP",
+   "region": "toronto",
+   "city": "Canada (on-site)",
+   "work_mode": "on-site",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "qa_testing",
+   "salary_text": "CA$70,000–95,000",
+   "salary_min_cad": 70000,
+   "salary_max_cad": 95000,
+   "posted_date": "2026-12-02",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 56,
+   "ai_related": false,
+   "skills_tags": [
+    "QA",
+    "Fintech"
+   ],
+   "why": "Mid-level testing in mortgage lending, near his financial rules-engine work.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. On-site.",
+   "url": "https://testdevjobs.com/job/first-national-financial-lp-software-test-engineer-ii-29671/",
+   "source": "TestDevJobs",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-bmo-software-developer-summer-2027-co-op-8-months",
+   "title": "Software Developer, Summer 2027 Co-op – 8 Months",
+   "employer": "BMO",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "co-op",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": "2026-12-27",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track",
+    "urgent_apply"
+   ],
+   "match_score": 56,
+   "ai_related": false,
+   "skills_tags": [
+    "Co-op",
+    "Banking"
+   ],
+   "why": "Bank developer co-op of 8 months starting summer 2027, with financial software he already knows from the product side.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Closes Dec 27. Confirm co-op enrolment rules, and that the term fits his MSc timeline.",
+   "url": "https://coopconnected.ca/jobs/bmo-software-developer-summer-2027-co-op-internship-8-months-toronto/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-bmo-software-developer-summer-2027-co-op-12-months",
+   "title": "Software Developer, Summer 2027 Co-op – 12 Months",
+   "employer": "BMO",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "co-op",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": "2026-12-27",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track",
+    "urgent_apply"
+   ],
+   "match_score": 52,
+   "ai_related": false,
+   "skills_tags": [
+    "Co-op",
+    "Banking"
+   ],
+   "why": "Bank developer co-op of 12 months starting summer 2027, with financial software he already knows from the product side.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Closes Dec 27. Confirm co-op enrolment rules, and that the term fits his MSc timeline.",
+   "url": "https://coopconnected.ca/jobs/bmo-software-developer-summer-2027-co-op-internship-12-months-toronto/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-amazon-software-development-engineer-intern-summer-2027",
+   "title": "Software Development Engineer Intern – Summer 2027",
+   "employer": "Amazon",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 42,
+   "ai_related": false,
+   "skills_tags": [
+    "Internship"
+   ],
+   "why": "Summer developer internship that fits between MSc terms, though it is general software engineering rather than front-end.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Usually aimed at computer-science students; confirm an HCI degree qualifies.",
+   "url": "https://coopconnected.ca/jobs/amazon-software-development-engineer-intern-summer-2027-can-toronto/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-doordash-software-engineer-intern-summer-2027",
+   "title": "Software Engineer Intern – Summer 2027",
+   "employer": "DoorDash",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 42,
+   "ai_related": false,
+   "skills_tags": [
+    "Internship"
+   ],
+   "why": "Summer developer internship that fits between MSc terms, though it is general software engineering rather than front-end.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Usually aimed at computer-science students; confirm an HCI degree qualifies.",
+   "url": "https://coopconnected.ca/jobs/doordash-software-engineer-intern-summer-2027-tor-toronto/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-steel-software-engineer-intern-summer-2027",
+   "title": "Software Engineer Intern – Summer 2027",
+   "employer": "Steel",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 44,
+   "ai_related": false,
+   "skills_tags": [
+    "Internship"
+   ],
+   "why": "Summer developer internship that fits between MSc terms, though it is general software engineering rather than front-end.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Usually aimed at computer-science students; confirm an HCI degree qualifies.",
+   "url": "https://coopconnected.ca/jobs/steel-software-engineer-intern-summer-2027-toronto/",
+   "source": "CoopConnected",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-client-senior-software-developer-full-stack-posted-decemb",
+   "title": "Senior Software Developer Full Stack – posted December 10",
+   "employer": "Randstad – unnamed Toronto client",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 42,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Fresh full-stack contract; only worth a look if the front-end share is large.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Senior engineering contract with an unknown stack.",
+   "url": "https://www.randstad.ca/jobs/senior-software-developer-full-stack_toronto_47891967/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-randstad-unnamed-toronto-client-intermediate-software-developer-posted-november-12",
+   "title": "Intermediate Software Developer – posted November 12",
+   "employer": "Randstad – unnamed Toronto client",
+   "region": "toronto",
+   "city": "Toronto",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "mid",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-12",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 44,
+   "ai_related": false,
+   "skills_tags": [],
+   "why": "Intermediate level is more reachable than the senior contracts if the stack is web-based.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Stack unknown.",
+   "url": "https://www.randstad.ca/jobs/intermediate-software-developer_toronto_47752625/",
+   "source": "Randstad",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-krux-analytics-senior-ux-designer",
+   "title": "Senior UX Designer",
+   "employer": "Krux Analytics",
+   "region": "alberta",
+   "city": "Calgary",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-17",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "most_matched"
+   ],
+   "match_score": 80,
+   "ai_related": false,
+   "skills_tags": [
+    "B2B SaaS",
+    "UX research",
+    "AI tools"
+   ],
+   "why": "B2B analytics SaaS at 6+ years with research, journey maps and AI tools in the workflow, close to his enterprise SaaS record.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Hybrid in Calgary, so it needs a move.",
+   "url": "https://builtincalgary.org/job/senior-ux-designer/12282540",
+   "source": "Built In",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-gitlab-senior-ux-designer-marketing",
+   "title": "Senior UX Designer, Marketing",
+   "employer": "GitLab",
+   "region": "alberta",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ux_product_design",
+   "salary_text": "US$139,200–$235,200 (US residents only)",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-16",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 74,
+   "ai_related": false,
+   "skills_tags": [
+    "Design systems",
+    "HTML/CSS",
+    "CRO",
+    "AI tools"
+   ],
+   "why": "Posted yesterday and remote in Canada: design systems, HTML/CSS, Figma and daily AI tool use, plus his creative-strategy past.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Needs A/B testing and conversion-optimisation experience. The published pay range is for US residents only.",
+   "url": "https://builtincalgary.org/job/senior-ux-designer-marketing/13632882",
+   "source": "Built In",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-applied-systems-lead-ux-designer",
+   "title": "Lead UX Designer",
+   "employer": "Applied Systems",
+   "region": "alberta",
+   "city": "Remote or hybrid (Calgary listing)",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "lead",
+   "role_family": "ux_product_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-01",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 66,
+   "ai_related": false,
+   "skills_tags": [
+    "B2B SaaS",
+    "Insurtech"
+   ],
+   "why": "Insurance SaaS with complex rules and workflows, similar to his enterprise rules-engine products.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Lead level.",
+   "url": "https://builtincalgary.org/job/lead-principal-ux-designer/12625948",
+   "source": "Built In",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-hyniva-service-designer",
+   "title": "Service Designer",
+   "employer": "Hyniva",
+   "region": "alberta",
+   "city": "Alberta (remote, occasional onsite)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "service_design",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 60,
+   "ai_related": false,
+   "skills_tags": [
+    "Service design"
+   ],
+   "why": "Mostly remote service design, one of his target families.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. May require living in Alberta. Posting date not shown.",
+   "url": "https://ca.indeed.com/viewjob?jk=bd2a4d46eb1731fa",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-samsara-staff-product-designer",
+   "title": "Staff Product Designer",
+   "employer": "Samsara",
+   "region": "alberta",
+   "city": "Edmonton (remote)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "staff",
+   "role_family": "ux_product_design",
+   "salary_text": "$161,600–$222,200 a year",
+   "salary_min_cad": 161600,
+   "salary_max_cad": 222200,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 60,
+   "ai_related": false,
+   "skills_tags": [
+    "Enterprise SaaS"
+   ],
+   "why": "Enterprise operations SaaS, his core domain, in a remote role.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Staff level is a step above his current title. Posting date not shown.",
+   "url": "https://ca.indeed.com/viewjob?jk=48d34dd828843b93",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-nexusv-inc-junior-web-and-graphic-designer",
+   "title": "Junior Web and Graphic Designer",
+   "employer": "NexusV Inc",
+   "region": "alberta",
+   "city": "Calgary (remote)",
+   "work_mode": "remote",
+   "employment_type": "part-time",
+   "seniority": "junior",
+   "role_family": "web_design",
+   "salary_text": "Up to $15 an hour",
+   "salary_min_cad": null,
+   "salary_max_cad": 31200,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada",
+    "side_income",
+    "student_track"
+   ],
+   "match_score": 46,
+   "ai_related": false,
+   "skills_tags": [
+    "Web design",
+    "Graphic design"
+   ],
+   "why": "8 to 12 remote hours a week fits around full-time study and uses his web and graphic skills.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Pay is low for his experience. Posting date not shown.",
+   "url": "https://ca.indeed.com/viewjob?jk=6c92d425e2e06011",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-precision-ai-full-stack-software-engineer-ai-products",
+   "title": "Full Stack Software Engineer, AI Products",
+   "employer": "Precision AI",
+   "region": "alberta",
+   "city": "Calgary",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "junior-mid",
+   "role_family": "ai_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-16",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 72,
+   "ai_related": true,
+   "skills_tags": [
+    "React",
+    "TypeScript",
+    "Node.js",
+    "LangChain",
+    "AWS"
+   ],
+   "why": "Posted within the last day and asks for only 2+ years: React and TypeScript with LangChain agents, which suits a designer who builds AI products.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Three days a week in a southeast Calgary office. Wants shipped back-end and agent-framework work.",
+   "url": "https://builtincalgary.org/job/full-stack-software-engineer-ai-products/13684946",
+   "source": "Built In",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-fabric-health-full-stack-engineer-growth",
+   "title": "Full Stack Engineer, Growth",
+   "employer": "Fabric Health",
+   "region": "alberta",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "frontend_dev",
+   "salary_text": "$100,000–$130,000 per year plus bonus",
+   "salary_min_cad": 100000,
+   "salary_max_cad": 130000,
+   "posted_date": "2026-12-02",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 62,
+   "ai_related": false,
+   "skills_tags": [
+    "React",
+    "Next.js",
+    "Django",
+    "A/B testing"
+   ],
+   "why": "React/Next.js with A/B testing at 3+ years in a health product, remote from Regina.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Also needs Django and event-tracking work.",
+   "url": "https://builtincalgary.org/job/full-stack-engineer-growth/12724053",
+   "source": "Built In",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-pengcorp-senior-frontend-developer-ui-ux",
+   "title": "Senior Frontend Developer – UI/UX",
+   "employer": "Pengcorp",
+   "region": "alberta",
+   "city": "Alberta",
+   "work_mode": null,
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ux_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 60,
+   "ai_related": false,
+   "skills_tags": [
+    "Front-end",
+    "UI/UX"
+   ],
+   "why": "A front-end job that names UI/UX in the title fits his design-plus-React profile.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Posting date, stack and work mode not shown.",
+   "url": "https://ca.indeed.com/viewjob?jk=4088dd83fc08e010",
+   "source": "Indeed",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-gitlab-fullstack-engineer-ai-engineering-duo-client-sdk",
+   "title": "Fullstack Engineer, AI Engineering – Duo Client SDK",
+   "employer": "GitLab",
+   "region": "alberta",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "ai_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada"
+   ],
+   "match_score": 48,
+   "ai_related": true,
+   "skills_tags": [
+    "TypeScript",
+    "AI tools"
+   ],
+   "why": "TypeScript work on AI developer tools, remote in Canada.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Likely expects deep TypeScript engineering; reposted role.",
+   "url": "https://builtincalgary.org/job/fullstack-engineer-typescript-ai-engineering-duo-client-sdk/10788149",
+   "source": "Built In",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-fabstation-intermediate-full-stack-developer-revops",
+   "title": "Intermediate Full Stack Developer – RevOps",
+   "employer": "FabStation",
+   "region": "alberta",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "software_dev",
+   "salary_text": "$80,000–$90,000 CAD",
+   "salary_min_cad": 80000,
+   "salary_max_cad": 90000,
+   "posted_date": "2026-11-25",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 44,
+   "ai_related": false,
+   "skills_tags": [
+    "Angular",
+    ".NET",
+    "TypeScript"
+   ],
+   "why": "Remote mid-level role with AI-assisted development and Figma as a plus.",
+   "eligibility_note": "Full-time, so better as a post-graduation target unless hours are flexible. Core stack is C#/.NET and Angular with 4+ years expected, away from his React skills.",
+   "url": "https://builtincalgary.org/job/intermediate-full-stack-developer-revops/12473769",
+   "source": "Built In",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-gaiia-senior-full-stack-software-developer-ai-customer-support-voice",
+   "title": "Senior Full-Stack Software Developer – AI Customer Support, Voice",
+   "employer": "gaiia",
+   "region": "alberta",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ai_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-08",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada"
+   ],
+   "match_score": 46,
+   "ai_related": true,
+   "skills_tags": [
+    "AI voice",
+    "Full-stack"
+   ],
+   "why": "AI voice support product at a company whose design opening is already on his radar.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Senior engineering role.",
+   "url": "https://builtincalgary.org/job/senior-full-stack-software-developer-ai-customer-support-voice/13004593",
+   "source": "Built In",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-affirm-software-engineer-ii-fullstack-capital-orchestration",
+   "title": "Software Engineer II, Fullstack – Capital Orchestration",
+   "employer": "Affirm",
+   "region": "alberta",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "mid",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-10",
+   "closing_date": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 42,
+   "ai_related": false,
+   "skills_tags": [
+    "Fintech",
+    "Full-stack"
+   ],
+   "why": "Fintech domain he knows, remote in Canada.",
+   "eligibility_note": "Seen on a listing page only; the full posting was not read. Full-time, so better as a post-graduation target unless hours are flexible. Mainly an engineering role, probably back-end heavy.",
+   "url": "https://builtincalgary.org/job/software-engineer-ii-fullstack-capital-orchestration/13091307",
+   "source": "Built In",
+   "verified": "search-snippet",
+   "history": [
+    {
+     "date": "2026-12-17",
      "event": "first_seen",
      "note": "Daily scan"
     }
