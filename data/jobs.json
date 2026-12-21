@@ -3,7 +3,7 @@
   "schema_version": 1,
   "name": "Job Radar — Regina · Toronto · Alberta",
   "created": "2026-11-23",
-  "last_run": "2026-12-20",
+  "last_run": "2026-12-21",
   "timezone": "America/Regina",
   "schedule": "Daily 06:40 America/Regina",
   "profile_summary": "UX/Product designer, 9 yrs (Software QA → UX/UI). Enterprise SaaS, loyalty/financial rules engines, POS/procurement, design systems, Figma + React/HTML/CSS. MSc HCI (University of Regina, thesis: AI-assisted search for students with dyslexia), graduating Dec 2027. Past: VFX rotoscoping lead + instructor, creative strategist/print.",
@@ -1022,6 +1022,40 @@
     ]
    },
    "notes": "Sunday scan: 3 new (1 design, 2 dev; all from Indeed), 25 re-sighted; 26 Indeed + 18 web searches (21 design, 23 dev)"
+  },
+  {
+   "date": "2026-12-21",
+   "run_type": "daily",
+   "new": 14,
+   "seen_again": 40,
+   "closed_today": 0,
+   "active_by_region": {
+    "regina": 96,
+    "toronto": 261,
+    "alberta": 104
+   },
+   "new_by_region": {
+    "regina": 5,
+    "toronto": 4,
+    "alberta": 5
+   },
+   "ai_related_share_active": 0.386,
+   "coverage": {
+    "worked": [
+     "Indeed connector: 39 searches (20 design, 19 dev) across Regina, Saskatoon, Toronto, Calgary, Edmonton and remote, plus part-time and internship developer searches; 11 of today's 14 new jobs came from Indeed (each read with get_job_details)",
+     "Web search: 22 job queries (10 design, 8 dev, 4 covering both), plus 4 for conferences, bursaries and market news",
+     "Pages read: IxDF posts, Distru (Lever), Ashby Design Engineer listing, Government of Alberta Senior Front End Designer, Amii Upper Bound bursary, Graphics Interface 2027, CHI 2027 posters and SRC, ICTC release"
+    ],
+    "blocked_or_thin": [
+     "Indeed's rate limit stopped the connector partway through and it did not recover: 8 further searches (6 design, 2 dev) did not run, and Mount Royal University design instructors and Fleetworthy Senior Software Engineer - AI (Edmonton) were seen but not read",
+     "Re-sighted jobs rest on search listings; their pages were not opened again today",
+     "Failed to load: Talent.com posts (UX Designer - AI Native, Staff Product Designer Agentic Experiences, Generative AI Engineer), CareerBeacon (Deep Transit Senior UI/UX Edmonton, MLSE Senior Product Designer, Vendasta Software Developer), Insight Global accessibility consultant, Jobgether front-end, JobMESH, Learn4Good, Jooble; UR Careers blocks fetching",
+     "Closed or stale and left out: Government of Alberta Senior Front End Designer, SalesJack Senior Software Engineer, Direct IT Playwright QA, Wealthsimple multi-team designer post (Oct 29), Compunnel Accessibility Specialist (Jan 2026), FCC Data Analyst (closed Nov 5), IxDF Sr Mobile UX Designer (Feb 2026)",
+     "Left out as off-target: Altitude Sports UX Designer (Montreal, French required), Business Edge junior sign designer, TLG Sales on-site content creator, Procom SAP test lead (10+ years), Celestica programmer intern (undergraduate, controlled goods)",
+     "Not reached directly: SaskTel, SGI, SaskPower, SaskEnergy, ISC, CAA SK, Cameco, Cova, Visionpool, Co.Labs, City of Regina, SRC, Amii careers, Showpass, NDAX, Ontario Public Service and City of Toronto boards"
+    ]
+   },
+   "notes": "14 new (6 design + 8 dev; 11 from Indeed) and 40 seen again: Tryuu part-time remote UI/UX Designer, NearSource AI mobile UX contract, First National AI Engineer and App Developer II (both close Dec 25), Precision Drilling summer 2027 interns (close Jan 10)"
   }
  ],
  "market_signals": [
@@ -1230,6 +1264,36 @@
    "direction": "up",
    "source": "CTV News / The Hub (Statistics Canada LFS)",
    "url": "https://www.ctvnews.ca/business/article/unemployment-falls-to-64-amid-gain-of-24000-jobs-in-november/"
+  },
+  {
+   "id": "ictc-ai-postings-jun-2026",
+   "date": "2026-12-14",
+   "region": "canada",
+   "metric": "Share of digital job postings mentioning AI",
+   "value": "26.5% by June 2026, more than four times a year earlier",
+   "direction": "up",
+   "source": "ICTC press release via BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/canadas-digital-economy-reaches-276-million-workers-as-ai-reshapes-skills-and-job-growth-moves-beyond-tech/"
+  },
+  {
+   "id": "ictc-digital-employment-q2-2026",
+   "date": "2026-12-14",
+   "region": "canada",
+   "metric": "Digital economy employment",
+   "value": "2.76 million workers in Q2 2026 (+2.4% YoY); 2.9% unemployment vs 6.4% nationally. Core digital occupations grew under 1% from Q1 2025 to Q2 2026, while digitally intensive roles grew 16.6%",
+   "direction": "up",
+   "source": "ICTC press release via BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/canadas-digital-economy-reaches-276-million-workers-as-ai-reshapes-skills-and-job-growth-moves-beyond-tech/"
+  },
+  {
+   "id": "ictc-alberta-q-growth",
+   "date": "2026-12-14",
+   "region": "alberta",
+   "metric": "Quarterly digital employment growth",
+   "value": "Alberta +4.8% and Ontario +3.6% led the provinces; BC fell 5.6%",
+   "direction": "up",
+   "source": "ICTC press release via BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/14/canadas-digital-economy-reaches-276-million-workers-as-ai-reshapes-skills-and-job-growth-moves-beyond-tech/"
   }
  ],
  "opportunities": [
@@ -1277,10 +1341,10 @@
    "where": "Edmonton Convention Centre",
    "fit": "high",
    "type": "conference / networking",
-   "deadline": "Event May 18–21, 2027; bursary intake usually opens months ahead",
-   "what": "Canada's largest AI conference (11,000 attendees in 2026). A limited number of talent bursaries go to students and early-career professionals each year, and past bursaries covered travel. Most of Alberta's AI employers are there in one week.",
-   "action": "Apply for a talent bursary as soon as it opens. Submit a poster or demo of MINDS if there's a call.",
-   "url": "https://www.amii.ca/events/upper-bound-2027"
+   "deadline": "Event May 18–21, 2027; general bursary applications open in early 2027 (the FAQ says January) for about a few weeks",
+   "what": "Canada's largest AI conference (11,000 attendees in 2026). A limited number of talent bursaries go to students and early-career professionals each year, and past bursaries covered travel. Most of Alberta's AI employers are there in one week. The 2027 bursary covers a conference and food pass (about $800) plus a travel stipend by region; general applicants go into a lottery.",
+   "action": "Apply as soon as it opens in January. The page asks for grad students in a quantitative field who know machine learning, so describe the LLM side of MINDS and confirm eligibility with talent@amii.ca.",
+   "url": "https://www.upperbound.ai/bursaries"
   },
   {
    "id": "national-ai-literacy",
@@ -1392,16 +1456,40 @@
    "what": "Faculties hire students for casual UI/UX, graphic/motion and research-assistant work, about 10 h/week, paid under the CUPE 2419 agreement. A UI/UX student RA role was posted in 2025.",
    "action": "Set a UR Careers alert for 'design', 'UX', 'web' and 'research assistant', and ask your supervisor and the Media, Art & Performance faculty about upcoming RA work.",
    "url": "https://www.uregina.ca/human-resources/career-opportunities/index.html"
+  },
+  {
+   "id": "chi-2027-posters-src",
+   "name": "CHI 2027 Posters and Student Research Competition",
+   "org": "ACM SIGCHI",
+   "where": "Pittsburgh, May 10–14, 2027",
+   "fit": "high",
+   "type": "conference / publication",
+   "deadline": "January 21, 2027 (both tracks)",
+   "what": "The main HCI conference. Posters take a 4-page anonymous extended abstract. The Student Research Competition takes up to 5 pages, and graduate students must submit alone, without supervisors as co-authors.",
+   "action": "Ask Orland whether early MINDS results are ready. Pick one track; the authorship rules differ.",
+   "url": "https://chi2027.acm.org/authors/posters/"
+  },
+  {
+   "id": "graphics-interface-2027",
+   "name": "Graphics Interface 2027 (HCI + graphics)",
+   "org": "Canadian Human-Computer Communications Society",
+   "where": "Winnipeg, Manitoba",
+   "fit": "high",
+   "type": "conference / publication",
+   "deadline": "Papers February 5, 2027; decisions April 30, 2027",
+   "what": "Canadian HCI and graphics conference a short trip from Regina. No publication fees, and there is an award for the best student papers.",
+   "action": "Consider it for a fuller MINDS paper, and check the separate call for posters and demos.",
+   "url": "https://conferences.graphicsinterface.org/2027/submissions/"
   }
  ],
  "intel": {
-  "updated": "2026-12-14",
-  "headline": "Three weeks in: 331 open roles tracked, ~38% touching AI, 53 of them on the dev track. Toronto still leads AI-product design (16 roles scoring 78+), Calgary/Edmonton lead plain product design (12), and the best dev-track fits are hybrid UX-engineer / UI-developer roles rather than pure software engineering. New postings stayed modest (6–11 a day this week, 21 on Dec 13). Keep the AI-UX + accessibility pitch, show working React builds, and use remote part-time AI-dev and AI-trainer work as the study-time lane.",
+  "updated": "2026-12-21",
+  "headline": "Four weeks in: 461 open roles tracked, about 39% touching AI, 138 of them (30%) on the dev track. 163 roles were added since Dec 15, but most came from Dec 15–17; the last four days brought only 3–14 a day as the holidays start. Toronto leads AI-product design (22 roles scoring 78+). The most time-sensitive openings are the bank Summer 2027 design internships (RBC, Jan 17 and Jan 24). On the dev side, hybrid UX-engineer / UI-developer posts still fit best.",
   "focus_roles": [
    {
     "rank": 1,
     "role": "AI Product Designer / UX for AI experiences",
-    "why": "Toronto holds 16 AI-product roles scoring 78+ after two weeks, the largest region/role cluster. New this week: Plooto (payments automation, asks for human-AI interaction design and code prototypes) and a physical-AI company in Toronto. Many posts now expect prototyping with Claude, Figma Make or Cursor, so MINDS and Bookkeeper AI should be shown as working builds. AI-skilled workers across the US and Canada grew 45% year over year (CBRE).",
+    "why": "Toronto holds 22 open AI-product design roles scoring 78+, up from 16 a week ago; remote/Saskatchewan has 6 and Alberta 5. Recent posts include an agentic AI platform for a big bank (Alliance Search Partners), Meltwater, Chatbase and Feathery, and Adecco's audit/finance SaaS role that names Claude Code and Replit in its stack. AI now appears in 26.5% of Canadian digital job postings (ICTC, June 2026), so MINDS and Bookkeeper AI should be shown as working builds.",
     "titles": [
      "AI Product Designer",
      "UX Designer, AI Experiences",
@@ -1414,7 +1502,7 @@
    {
     "rank": 2,
     "role": "Accessibility-focused UX (cognitive accessibility)",
-    "why": "Accessibility posts keep coming in Toronto (Coforge accessibility tester, YuJa, 4FMV, bank contracts) and many ask for WCAG/AODA plus QA tooling (JAWS, NVDA, Axe). Your QA first career plus dyslexia research is an unusual pairing, so lean on it.",
+    "why": "Only 13 open posts are accessibility-first, but WCAG keeps showing up inside UX, UI-developer and QA posts (Apply Digital accessibility consultant, U of T Scarborough accessibility learning strategist closing Jan 10, Ontario public-sector testing with AODA). Your QA first career plus dyslexia research is an unusual pairing, so use it as the edge on broader roles.",
     "titles": [
      "Accessibility Specialist",
      "UX Accessibility Consultant",
@@ -1424,7 +1512,7 @@
    {
     "rank": 3,
     "role": "Service designer, government digital",
-    "why": "Ontario keeps buying service design through staffing contracts (Rubicon Path RQ08016/RQ09146, Source Code, Randstad), and Edmonton has Vantix/GoA seats. Many are onsite in Toronto, so treat them as a Jan 2028 pipeline, not a study-time job.",
+    "why": "24 open service-design posts, mostly government work through staffing firms in Ontario and Alberta. Many are full-time contracts, and some limit who can apply or ask for years of public-sector experience, so check the rules first. Treat this as a Jan 2028 pipeline, not a study-time job.",
     "titles": [
      "Service Designer",
      "UX Consultant (public sector)"
@@ -1433,7 +1521,7 @@
    {
     "rank": 4,
     "role": "Senior product designer, fintech / rules-heavy SaaS",
-    "why": "Wagepoint, NDAX, Jobber, Visionpool: the reward-engine and tier-system work transfers directly. A safe fallback track that pays well.",
+    "why": "37 general UX/product roles score 78+: Toronto 14, Alberta 12 and Regina/remote 11. Wagepoint, Jobber, Aequilibrium and gaiia all sit close to the reward-engine, billing and tier-system work. A safe fallback track that pays well.",
     "titles": [
      "Senior/Staff Product Designer"
     ]
@@ -1441,7 +1529,7 @@
    {
     "rank": 5,
     "role": "Dev track: UX engineer / UI developer / design technologist",
-    "why": "The strongest dev fits are hybrids that want Figma plus React/TypeScript: Creative Niche UX Engineer (82), Randstad Junior UI/UX Developer (80, closes Jan 4), a Toronto UX/UI Developer (React + Figma, 72) and Appnovation's Senior Creative Technologist (design systems, Figma-to-code, v0/Lovable). Pure back-end or 7+ year engineering roles (Kobo SE III, Montney, Syndio) score low, so don't chase them.",
+    "why": "The strongest dev fits still want Figma plus React/TypeScript: Creative Niche UX Engineer (82), Decoda Health Product Design Engineer (82), Randstad Junior UI/UX Developer (80, closes Jan 4), a UX-focused front-end contract at a media company (76) and Ashby's Design Engineer, Canada (74). First National's developer roles (close Dec 25) show the other side: finance rules knowledge helps, but they still want 5+ years of coding.",
     "titles": [
      "UX Engineer",
      "Design Technologist",
@@ -1453,7 +1541,7 @@
    {
     "rank": 6,
     "role": "Dev track: QA / test automation and AI-assisted development",
-    "why": "QA keeps appearing (PLATO finance QA in Regina, Ontario public-sector testing contracts incl. a rules-engine one, TalentWorld Calgary at $55–65/h) but most want 10+ QA years; pitch QA + UX together. Remote part-time AI-developer gigs (Benji's Plants, Metanoya intern, DataAnnotation full-stack AI trainer) are the realistic study-time dev work.",
+    "why": "26 open QA posts. Regina has PLATO's finance and payroll QA roles, and RELQ's remote POS Tester matches the POS background. Senior bank and utility QA contracts in Calgary pay about $55–74/h but want 7+ years of QA. For study-time dev work, look at Benji's Plants (part-time AI developer) and coding AI-trainer platforms.",
     "titles": [
      "QA Analyst",
      "Test Automation (Playwright)",
@@ -1463,19 +1551,19 @@
    }
   ],
   "deprioritize": [
-   "Onsite-only full-time Toronto contracts while you are studying in Regina (e.g., Randstad 5-days-onsite service design)",
-   "Pure graphic/print roles unless part-time or remote (Job Bank: print demand declining)",
+   "Onsite-only full-time contracts in Toronto or Calgary while you are studying in Regina",
+   "Pure graphic/print roles unless part-time or remote (recent sign-shop and apparel posts want production specialists)",
    "Generalist junior UI roles in Toronto (crowded)",
-   "AI engineer roles that are ML-engineering only (Eau Claire, R&P Level 4): low design leverage",
-   "Old aggregator re-posts (JobLeads, tryapplynow, CareerBeacon 'posted yesterday' copies): several this week showed apply-by dates from 2025, so check the employer page first",
-   "Back-end-led or 7+ year engineering roles (Kobo SE III .NET, Montney full-stack, Syndio Staff AI): low match on the dev track",
-   "Roles needing security clearance before submission (Procom federal web contracts) unless you already hold one"
+   "AI engineer roles that need production RAG or multi-agent systems (First National, Distru, Robots & Pencils Level 4): low design leverage",
+   "Old aggregator re-posts: this week's checks again found closed or months-old listings still in search results, so check the employer page first",
+   "Back-end-led or 6+ year engineering roles (Kobo SE III .NET, Montney full-stack, First Canadian): low match on the dev track",
+   "Roles needing security clearance or public-sector history before submission unless you already have it"
   ],
   "relocation": [
    {
     "city": "Calgary",
     "verdict": "Best place to move after graduating",
-    "why": "#1 tech-talent growth in North America three years running (+56%, 2022–25), with tech jobs far outpacing local tech graduates. UX pay is on par with Toronto (Robert Half mid ~$102k) at much lower living costs. AI-design employers include Robots & Pencils, Wagepoint and NDAX."
+    "why": "#1 tech-talent growth in North America three years running (+56%, 2022–25), with tech jobs far outpacing local tech graduates. UX pay is on par with Toronto (Robert Half mid ~$102k) at much lower living costs. AI-design employers include Robots & Pencils, Wagepoint and NDAX. Alberta also led quarterly digital job growth in ICTC's December report (+4.8%)."
    },
    {
     "city": "Toronto",
@@ -1490,7 +1578,7 @@
    {
     "city": "Regina",
     "verdict": "Stay until graduation, maybe a little longer",
-    "why": "Few posts but solid ones (FCC, SGI, Cova, Visionpool remote, 7shifts and zu in Saskatoon, staffing-agency contracts at $95k mid). Staying is likely worth it if a Saskatchewan-tied pathway matters to you: some routes need Saskatchewan work after graduating. Check this before moving."
+    "why": "Few local posts but solid ones, and remote-Canada work you can do from here (FCC, SGI, Cova, Visionpool remote, 7shifts and zu in Saskatoon, staffing-agency contracts at $95k mid). Staying is likely worth it if a Saskatchewan-tied pathway matters to you: some routes need Saskatchewan work after graduating. Check this before moving."
    }
   ],
   "prep_plan": [
@@ -1499,16 +1587,18 @@
     "items": [
      "Rebuild the portfolio around 3 case studies: Journey Engine (enterprise rules → drag-and-drop), MINDS (LLM scaffold for dyslexia, with research method + evaluation), Bookkeeper AI (human-in-the-loop trust).",
      "Ship MINDS as a live, working prototype built with Claude Code. 'I design and build with AI agents' is the line Toronto posts ask for.",
-     "Apply now to the Summer 2027 internships (Lyft UX Research, Manulife), if your program allows a summer work term.",
+     "Apply now to the Summer 2027 internships (RBC by Jan 17 and Jan 24, Scotiabank, Manulife, Lyft), if your program allows a summer work term.",
+     "Decide with Orland this week whether MINDS is ready for a CHI 2027 poster or the Student Research Competition (both Jan 21), or a Graphics Interface 2027 paper (Feb 5, Winnipeg).",
      "Pitch a Mitacs Accelerate project to Orland.",
-     "Dev track: put two React/TypeScript builds on GitHub (MINDS front end + a design-system component library with tests in Playwright) so UX-engineer and UI-developer posts can see code, not just Figma."
+     "Dev track: put two React/TypeScript builds on GitHub (MINDS front end + a design-system component library with tests in Playwright) so UX-engineer and UI-developer posts can see code, not just Figma.",
+     "Apply for the Upper Bound talent bursary when it opens in January; general applicants go into a lottery and the window is short."
     ]
    },
    {
     "window": "Mar – Jun 2027",
     "items": [
      "Earn an accessibility credential (IAAP CPACC or WAS) and add a WCAG audit case study.",
-     "Submit a thesis paper (e.g., ASSETS/CHI late-breaking) so 'published HCI researcher' is on the CV.",
+     "Submit a thesis paper to a later venue such as ASSETS if the January and February deadlines are too soon, so 'published HCI researcher' is on the CV.",
      "Attend Upper Bound in Edmonton (May 18–21) on a bursary and book 10 coffee chats with Calgary/Edmonton design leads.",
      "Take AI-trainer / design-eval contract hours (DataAnnotation-type) within your allowed hours."
     ]
@@ -1531,14 +1621,15 @@
    }
   ],
   "apply_now": [
-   "Robots & Pencils: UX Designer, AI Experiences (Calgary, remote-friendly), score 90, still listed",
-   "ImageX: freelance Senior UX/UI Designer, ~20 h/week (remote Canada), fits full-time study",
-   "Randstad: Junior UI/UX Developer, 12-month hybrid Toronto contract (React + WCAG), closes Jan 4; a dev-track fit if reduced or remote hours are possible",
-   "Benji's Plants: part-time AI Developer (remote, 10–20 h/week, Claude Code-style agents): dev-track cash flow that fits study",
-   "Lyft: UX Research Intern, Summer 2027 (Toronto); requires Canadian HCI enrolment and graduation Dec 2027–Summer 2028, which matches you",
-   "AI-trainer / evaluator gigs (IxDF design evaluator, Weekday AI design evaluation, DataAnnotation full-stack AI trainer) within your allowed hours"
+   "First, by deadline. Randstad: Junior UI/UX Developer, Toronto hybrid contract (React + WCAG), closes Jan 4; it needs office days, so ask about reduced or remote hours",
+   "RBC: Summer Product Design in Wealth Management (closes Jan 17) and Researcher Design, Personal Banking (closes Jan 24, score 87); full-time summer terms in Toronto that leave time to finish the degree",
+   "Scotiabank UX/Product Design, Manulife Product Design (UX) and Lyft UX Research, all Summer 2027 in Toronto; closing dates are not shown, so check them this week",
+   "Tryuu: part-time remote UI/UX Designer (posted Dec 18), fits study; low starting pay, wants Rive/Lottie motion",
+   "ImageX: freelance Senior UX/UI Designer and UX consultant, about 20 h/week, remote Canada (last seen Dec 13–15)",
+   "Robots & Pencils: UX Designer, AI Experiences (Calgary, remote-friendly), score 90, last seen Dec 19",
+   "Dev track: Benji's Plants part-time AI Developer (remote, 10–20 h/week), and Precision Drilling's Software Engineering Intern in Nisku (closes Jan 10) if your program counts as equivalent"
   ],
-  "caveats": "Rankings draw on 23 runs (Nov 23 – Dec 14) and are still directional. Most 'last seen' dates rest on search listings rather than fresh page fetches, and Indeed returned few design roles in Saskatchewan. Dev-track scoring favours front-end, UX-engineer and QA roles; senior back-end roles are kept only for awareness. Open the link before applying. Not immigration or legal advice."
+  "caveats": "Rankings draw on 30 runs (Nov 23 – Dec 21) and are still directional. Most 'last seen' dates rest on search listings rather than fresh page checks, so some open roles may already be filled. Week-to-week changes also reflect wider searching, not only the market. Indeed shows almost no design roles in Saskatchewan. Open the link before applying. Not immigration or legal advice."
  },
  "jobs": [
   {
@@ -5115,8 +5206,8 @@
    "posted_date": "2026-09-01",
    "closing_date": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-16",
-   "times_seen": 5,
+   "last_seen": "2026-12-21",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "grad_2027_pipeline",
@@ -5158,6 +5249,11 @@
     },
     {
      "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -12252,7 +12348,7 @@
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-30",
    "times_seen": 2,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "watchlist"
    ],
@@ -12279,6 +12375,11 @@
      "date": "2026-11-30",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -12782,7 +12883,7 @@
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-30",
    "times_seen": 2,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "watchlist"
    ],
@@ -12810,6 +12911,11 @@
      "date": "2026-11-30",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -13190,7 +13296,7 @@
    "first_seen": "2026-11-27",
    "last_seen": "2026-11-30",
    "times_seen": 3,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "watchlist"
    ],
@@ -13224,6 +13330,11 @@
      "date": "2026-11-30",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -13243,8 +13354,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-19",
-   "times_seen": 13,
+   "last_seen": "2026-12-21",
+   "times_seen": 14,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -13328,6 +13439,11 @@
     },
     {
      "date": "2026-12-19",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -14640,8 +14756,8 @@
    "posted_date": "2026-11-06",
    "closing_date": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-20",
-   "times_seen": 23,
+   "last_seen": "2026-12-21",
+   "times_seen": 24,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -14776,6 +14892,11 @@
      "date": "2026-12-20",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -14855,8 +14976,8 @@
    "posted_date": "2026-10-22",
    "closing_date": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-20",
-   "times_seen": 9,
+   "last_seen": "2026-12-21",
+   "times_seen": 10,
    "status": "active",
    "categories": [],
    "match_score": 64,
@@ -14917,6 +15038,11 @@
      "date": "2026-12-20",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -14938,7 +15064,7 @@
    "first_seen": "2026-11-28",
    "last_seen": "2026-11-30",
    "times_seen": 2,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [],
    "match_score": 60,
    "ai_related": false,
@@ -14963,6 +15089,11 @@
      "date": "2026-11-30",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -14982,8 +15113,8 @@
    "posted_date": "2026-10-28",
    "closing_date": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-19",
-   "times_seen": 17,
+   "last_seen": "2026-12-21",
+   "times_seen": 18,
    "status": "active",
    "categories": [
     "watchlist"
@@ -15085,6 +15216,11 @@
     },
     {
      "date": "2026-12-19",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -15490,8 +15626,8 @@
    "posted_date": "2026-11-12",
    "closing_date": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-16",
-   "times_seen": 13,
+   "last_seen": "2026-12-21",
+   "times_seen": 14,
    "status": "active",
    "categories": [
     "remote_canada"
@@ -15572,6 +15708,11 @@
     },
     {
      "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -16444,7 +16585,7 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "times_seen": 1,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "ai_frontier",
     "remote_canada",
@@ -16470,6 +16611,11 @@
      "date": "2026-11-30",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -16540,7 +16686,7 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "times_seen": 1,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "ai_frontier",
     "most_matched",
@@ -16566,6 +16712,11 @@
      "date": "2026-11-30",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -16649,7 +16800,7 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "times_seen": 1,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "watchlist"
    ],
@@ -16670,6 +16821,11 @@
      "date": "2026-11-30",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -16756,7 +16912,7 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "times_seen": 1,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "watchlist"
    ],
@@ -16778,6 +16934,11 @@
      "date": "2026-11-30",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -16799,7 +16960,7 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "times_seen": 1,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "watchlist"
    ],
@@ -16821,6 +16982,11 @@
      "date": "2026-11-30",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -16842,7 +17008,7 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "times_seen": 1,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "watchlist"
    ],
@@ -16864,6 +17030,11 @@
      "date": "2026-11-30",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -16885,7 +17056,7 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-11-30",
    "times_seen": 1,
-   "status": "active",
+   "status": "likely_closed",
    "categories": [
     "watchlist"
    ],
@@ -16909,6 +17080,11 @@
      "date": "2026-11-30",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "likely_closed",
+     "note": "not seen for 21+ days"
     }
    ]
   },
@@ -17078,8 +17254,8 @@
    "posted_date": "2026-11-17",
    "closing_date": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-20",
-   "times_seen": 7,
+   "last_seen": "2026-12-21",
+   "times_seen": 8,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -17135,6 +17311,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -18307,8 +18488,8 @@
    "posted_date": "2026-11-02",
    "closing_date": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20",
-   "times_seen": 14,
+   "last_seen": "2026-12-21",
+   "times_seen": 15,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -18395,6 +18576,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -19760,7 +19946,7 @@
     "Google Slides"
    ],
    "why": "Async, high-rate AI-evaluation gig using his user-research and synthesis skills; the master's-degree preference suits an MSc HCI student.",
-   "eligibility_note": "Freelance; needs 5+ yrs user/customer research. Check study-permit off-campus work-hour limits.",
+   "eligibility_note": "Freelance; needs 5+ yrs user/customer research. Check your allowed work hours while studying.",
    "url": "https://ixdf.org/jobs/user-research-expert-evaluator-ai-trainer-remote",
    "source": "IxDF",
    "verified": "page-fetched",
@@ -19813,7 +19999,7 @@
     "AI evaluation"
    ],
    "why": "Design-quality evaluation for AI uses his print/graphic and UI eye at ~15 h/week, workable alongside study.",
-   "eligibility_note": "Contractor; min 15 h/week. Check study-permit off-campus work-hour limits.",
+   "eligibility_note": "Contractor; min 15 h/week. Check your allowed work hours while studying.",
    "url": "https://jobs.workable.com/jobs/1ce82201-0ecf-40f4-9fed-f74d2b5089cd.md",
    "source": "Workable",
    "verified": "page-fetched",
@@ -19933,8 +20119,8 @@
    "posted_date": "2026-11-30",
    "closing_date": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-20",
-   "times_seen": 9,
+   "last_seen": "2026-12-21",
+   "times_seen": 10,
    "status": "active",
    "categories": [],
    "match_score": 58,
@@ -19994,6 +20180,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -20200,7 +20391,7 @@
     "AI"
    ],
    "why": "Short remote contract reimagining SaaS interfaces as chat-based workflows; uses his SaaS and AI-interaction work and fits alongside study.",
-   "eligibility_note": "One-month contractor; confirm hours versus study-permit limits.",
+   "eligibility_note": "One-month contractor; confirm hours against your allowed study-time hours.",
    "url": "https://jobs.lever.co/shyftlabs/fc5b3a94-807e-4447-8147-14cebe3e08c7",
    "source": "Lever",
    "verified": "page-fetched",
@@ -21782,8 +21973,8 @@
    "posted_date": "2026-12-08",
    "closing_date": null,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-20",
-   "times_seen": 5,
+   "last_seen": "2026-12-21",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "most_matched",
@@ -21829,6 +22020,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -22270,8 +22466,8 @@
    "posted_date": "2026-12-07",
    "closing_date": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-19",
-   "times_seen": 5,
+   "last_seen": "2026-12-21",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "watchlist"
@@ -22313,6 +22509,11 @@
     },
     {
      "date": "2026-12-19",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -22801,8 +23002,8 @@
    "posted_date": "2026-12-08",
    "closing_date": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-20",
-   "times_seen": 6,
+   "last_seen": "2026-12-21",
+   "times_seen": 7,
    "status": "active",
    "categories": [],
    "match_score": 34,
@@ -22847,6 +23048,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -23185,8 +23391,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
-   "times_seen": 3,
+   "last_seen": "2026-12-21",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "remote_canada"
@@ -23220,6 +23426,11 @@
     },
     {
      "date": "2026-12-16",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -23465,8 +23676,8 @@
    "posted_date": "2026-12-10",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-20",
-   "times_seen": 7,
+   "last_seen": "2026-12-21",
+   "times_seen": 8,
    "status": "active",
    "categories": [
     "watchlist"
@@ -23523,6 +23734,11 @@
      "date": "2026-12-20",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -23542,8 +23758,8 @@
    "posted_date": "2026-11-25",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-20",
-   "times_seen": 7,
+   "last_seen": "2026-12-21",
+   "times_seen": 8,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -23597,6 +23813,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -24028,8 +24249,8 @@
    "posted_date": "2026-12-05",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-20",
-   "times_seen": 7,
+   "last_seen": "2026-12-21",
+   "times_seen": 8,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -24087,6 +24308,11 @@
      "date": "2026-12-20",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -24106,8 +24332,8 @@
    "posted_date": "2026-10-13",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-18",
-   "times_seen": 3,
+   "last_seen": "2026-12-21",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -24142,6 +24368,11 @@
     },
     {
      "date": "2026-12-18",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -24209,8 +24440,8 @@
    "posted_date": "2026-12-04",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-20",
-   "times_seen": 7,
+   "last_seen": "2026-12-21",
+   "times_seen": 8,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -24266,6 +24497,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -24383,8 +24619,8 @@
    "posted_date": "2026-12-10",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-19",
-   "times_seen": 5,
+   "last_seen": "2026-12-21",
+   "times_seen": 6,
    "status": "active",
    "categories": [],
    "match_score": 50,
@@ -24427,6 +24663,11 @@
      "date": "2026-12-19",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -24446,8 +24687,8 @@
    "posted_date": "2026-12-10",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-19",
-   "times_seen": 5,
+   "last_seen": "2026-12-21",
+   "times_seen": 6,
    "status": "active",
    "categories": [],
    "match_score": 52,
@@ -24487,6 +24728,11 @@
     },
     {
      "date": "2026-12-19",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -24551,8 +24797,8 @@
    "posted_date": "2026-12-06",
    "closing_date": null,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-20",
-   "times_seen": 3,
+   "last_seen": "2026-12-21",
+   "times_seen": 4,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -24584,6 +24830,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -24694,8 +24945,8 @@
    "posted_date": "2026-12-09",
    "closing_date": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "times_seen": 1,
+   "last_seen": "2026-12-21",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "watchlist"
@@ -24720,6 +24971,11 @@
      "date": "2026-12-14",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -24803,8 +25059,8 @@
    "posted_date": "2026-11-30",
    "closing_date": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
-   "times_seen": 6,
+   "last_seen": "2026-12-21",
+   "times_seen": 7,
    "status": "active",
    "categories": [
     "watchlist"
@@ -24855,6 +25111,11 @@
      "date": "2026-12-20",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -24874,8 +25135,8 @@
    "posted_date": "2026-11-30",
    "closing_date": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
-   "times_seen": 4,
+   "last_seen": "2026-12-21",
+   "times_seen": 5,
    "status": "active",
    "categories": [],
    "match_score": 34,
@@ -24910,6 +25171,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -25748,8 +26014,8 @@
    "posted_date": "2026-12-02",
    "closing_date": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-20",
-   "times_seen": 5,
+   "last_seen": "2026-12-21",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -25790,6 +26056,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -25937,8 +26208,8 @@
    "posted_date": "2026-10-22",
    "closing_date": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-18",
-   "times_seen": 3,
+   "last_seen": "2026-12-21",
+   "times_seen": 4,
    "status": "active",
    "categories": [],
    "match_score": 68,
@@ -25965,6 +26236,11 @@
     },
     {
      "date": "2026-12-18",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -26242,8 +26518,8 @@
    "posted_date": "2026-11-17",
    "closing_date": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-20",
-   "times_seen": 5,
+   "last_seen": "2026-12-21",
+   "times_seen": 6,
    "status": "active",
    "categories": [
     "student_track"
@@ -26283,6 +26559,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -27643,8 +27924,8 @@
    "posted_date": null,
    "closing_date": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "times_seen": 1,
+   "last_seen": "2026-12-21",
+   "times_seen": 2,
    "status": "unknown",
    "categories": [],
    "match_score": 74,
@@ -27663,6 +27944,11 @@
      "date": "2026-12-16",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -28032,8 +28318,8 @@
    "posted_date": "2026-12-10",
    "closing_date": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
-   "times_seen": 3,
+   "last_seen": "2026-12-21",
+   "times_seen": 4,
    "status": "active",
    "categories": [],
    "match_score": 50,
@@ -28059,6 +28345,11 @@
      "date": "2026-12-20",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -28078,8 +28369,8 @@
    "posted_date": "2026-12-14",
    "closing_date": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
-   "times_seen": 4,
+   "last_seen": "2026-12-21",
+   "times_seen": 5,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -28117,6 +28408,11 @@
      "date": "2026-12-20",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -28136,8 +28432,8 @@
    "posted_date": "2026-11-26",
    "closing_date": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
-   "times_seen": 2,
+   "last_seen": "2026-12-21",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -28165,6 +28461,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -30428,8 +30729,8 @@
    "posted_date": "2026-12-15",
    "closing_date": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "times_seen": 1,
+   "last_seen": "2026-12-21",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -30453,6 +30754,11 @@
      "date": "2026-12-18",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -30691,8 +30997,8 @@
    "posted_date": "2026-12-02",
    "closing_date": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
-   "times_seen": 2,
+   "last_seen": "2026-12-21",
+   "times_seen": 3,
    "status": "active",
    "categories": [],
    "match_score": 42,
@@ -30717,6 +31023,11 @@
     },
     {
      "date": "2026-12-19",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -31058,8 +31369,8 @@
    "posted_date": "2026-12-18",
    "closing_date": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
-   "times_seen": 2,
+   "last_seen": "2026-12-21",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "grad_2027_pipeline"
@@ -31087,6 +31398,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -31203,8 +31519,8 @@
    "posted_date": "2026-12-16",
    "closing_date": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
-   "times_seen": 2,
+   "last_seen": "2026-12-21",
+   "times_seen": 3,
    "status": "active",
    "categories": [],
    "match_score": 48,
@@ -31230,6 +31546,11 @@
     },
     {
      "date": "2026-12-20",
+     "event": "seen_again",
+     "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
      "event": "seen_again",
      "note": "still listed"
     }
@@ -31291,8 +31612,8 @@
    "posted_date": "2026-12-08",
    "closing_date": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
-   "times_seen": 2,
+   "last_seen": "2026-12-21",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "ai_frontier"
@@ -31321,6 +31642,11 @@
      "date": "2026-12-20",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -31340,8 +31666,8 @@
    "posted_date": "2026-12-16",
    "closing_date": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "times_seen": 1,
+   "last_seen": "2026-12-21",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "side_income",
@@ -31364,6 +31690,11 @@
      "date": "2026-12-19",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -31426,8 +31757,8 @@
    "posted_date": "2026-12-14",
    "closing_date": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
-   "times_seen": 2,
+   "last_seen": "2026-12-21",
+   "times_seen": 3,
    "status": "active",
    "categories": [
     "remote_canada",
@@ -31456,6 +31787,11 @@
      "date": "2026-12-20",
      "event": "seen_again",
      "note": "still listed"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -31475,8 +31811,8 @@
    "posted_date": "2026-12-19",
    "closing_date": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "times_seen": 1,
+   "last_seen": "2026-12-21",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -31502,6 +31838,11 @@
      "date": "2026-12-20",
      "event": "first_seen",
      "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
     }
    ]
   },
@@ -31565,8 +31906,8 @@
    "posted_date": "2026-12-09",
    "closing_date": null,
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "times_seen": 1,
+   "last_seen": "2026-12-21",
+   "times_seen": 2,
    "status": "active",
    "categories": [
     "ai_frontier",
@@ -31590,6 +31931,636 @@
    "history": [
     {
      "date": "2026-12-20",
+     "event": "first_seen",
+     "note": "Daily scan"
+    },
+    {
+     "date": "2026-12-21",
+     "event": "seen_again",
+     "note": "still listed"
+    }
+   ]
+  },
+  {
+   "id": "regina-tryuu-ui-ux-designer-part-time-remote",
+   "title": "UI/UX Designer (part-time, remote)",
+   "employer": "Tryuu",
+   "region": "regina",
+   "city": "Remote (Canada; employer in Vancouver, BC)",
+   "work_mode": "remote",
+   "employment_type": "part-time",
+   "seniority": "mid",
+   "role_family": "ux_product_design",
+   "salary_text": "From $20.00 per hour",
+   "salary_min_cad": 41600,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-18",
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "most_matched",
+    "remote_canada",
+    "side_income",
+    "student_track"
+   ],
+   "match_score": 80,
+   "ai_related": true,
+   "skills_tags": [
+    "Figma variables & components",
+    "usability tests",
+    "A/B tests",
+    "accessibility",
+    "reduced motion",
+    "Rive/Lottie motion",
+    "AI interaction states"
+   ],
+   "why": "Part-time and fully remote, so it fits full-time study. It asks for a maintained Figma component library, usability testing, accessibility and motion for AI states, which lines up with his design-system work and VFX background.",
+   "eligibility_note": "Pay starts low ($20/h) and hours are not stated. Wants motion work in Rive, Lottie or similar. Listed under Vancouver but marked remote; confirm Saskatchewan is fine.",
+   "url": "https://to.indeed.com/aakpl77nrn4d",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-tryuu-full-stack-developer-part-time-remote",
+   "title": "Full Stack Developer (part-time, remote)",
+   "employer": "Tryuu",
+   "region": "regina",
+   "city": "Remote (Canada; employer in Vancouver, BC)",
+   "work_mode": "remote",
+   "employment_type": "part-time",
+   "seniority": "senior",
+   "role_family": "software_dev",
+   "salary_text": "From $20.00 per hour",
+   "salary_min_cad": 41600,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-17",
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada",
+    "side_income",
+    "student_track"
+   ],
+   "match_score": 46,
+   "ai_related": true,
+   "skills_tags": [
+    "Next.js",
+    "React Native",
+    "TypeScript",
+    "Playwright",
+    "LLM integrations",
+    "AWS"
+   ],
+   "why": "Part-time remote React/Next.js work with LLM features, but the bar is a senior production engineer across web, mobile and AWS. The UI/UX post at the same company is the better way in.",
+   "eligibility_note": "Applications only advance with proof of a 50%+ production improvement held for 30 days and a shipped, evaluated AI feature. Title says Vancouver; work location says remote.",
+   "url": "https://to.indeed.com/aagljk74vsgv",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-first-national-financial-lp-ai-engineer-application-development",
+   "title": "AI Engineer, Application Development",
+   "employer": "First National Financial LP",
+   "region": "toronto",
+   "city": "Toronto, ON",
+   "work_mode": "onsite",
+   "employment_type": "full-time",
+   "seniority": "mid-senior",
+   "role_family": "ai_engineering",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-27",
+   "closing_date": "2026-12-25",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "urgent_apply"
+   ],
+   "match_score": 50,
+   "ai_related": true,
+   "skills_tags": [
+    "agentic workflows",
+    "RAG",
+    "deterministic rules",
+    "human-in-the-loop",
+    "Python",
+    "Databricks",
+    "Azure"
+   ],
+   "why": "The work mixes AI agents with deterministic mortgage rules and human review, close to his rules-engine and human-in-the-loop design experience. The day-to-day is Python/SQL engineering, so it is a stretch.",
+   "eligibility_note": "Closes Dec 25. Full-time in Toronto, 5+ years of software/ML engineering, production RAG or agent experience.",
+   "url": "https://to.indeed.com/aazpw78n66hb",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-first-national-financial-lp-application-developer-ii-application-development",
+   "title": "Application Developer II, Application Development",
+   "employer": "First National Financial LP",
+   "region": "toronto",
+   "city": "Toronto, ON (hybrid)",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "mid-senior",
+   "role_family": "software_dev",
+   "salary_text": "$80,000 - $110,000",
+   "salary_min_cad": 80000,
+   "salary_max_cad": 110000,
+   "posted_date": "2026-12-08",
+   "closing_date": "2026-12-25",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "urgent_apply"
+   ],
+   "match_score": 54,
+   "ai_related": true,
+   "skills_tags": [
+    "React/Angular",
+    "TypeScript",
+    "C#/.NET",
+    "SQL",
+    "AI-assisted development",
+    "mortgage"
+   ],
+   "why": "Full-stack mortgage applications with React/TypeScript and AI-assisted development, in the finance/rules domain he knows. The SQL and .NET side is outside his CV.",
+   "eligibility_note": "Closes Dec 25. Full-time hybrid in Toronto and about 5+ years of software development.",
+   "url": "https://to.indeed.com/aat92p9bwvgz",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-raise-unnamed-financial-institution-client-senior-qa-analyst-salesforce-enterprise",
+   "title": "Senior QA Analyst, Salesforce Enterprise CRM (contract)",
+   "employer": "Raise – unnamed financial institution client",
+   "region": "alberta",
+   "city": "Calgary, AB",
+   "work_mode": null,
+   "employment_type": "contract",
+   "seniority": "senior",
+   "role_family": "qa_testing",
+   "salary_text": "$58.82 to $73.53/hour, contract to 6/30/2027",
+   "salary_min_cad": 122346,
+   "salary_max_cad": 152942,
+   "posted_date": "2026-12-18",
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 58,
+   "ai_related": false,
+   "skills_tags": [
+    "Salesforce FSC",
+    "Playwright",
+    "Selenium",
+    "PyTest",
+    "risk-based testing",
+    "financial services"
+   ],
+   "why": "Risk-based and end-to-end testing for a bank CRM draws on his QA first career and his financial rules-engine products.",
+   "eligibility_note": "7+ years of QA with hands-on Salesforce and SAP CRM testing. Criminal and credit check. Contract ends Jun 30, 2027, during his studies.",
+   "url": "https://to.indeed.com/aaj8j6q4qvbw",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-first-canadian-financial-group-senior-software-developer",
+   "title": "Senior Software Developer",
+   "employer": "First Canadian Financial Group",
+   "region": "alberta",
+   "city": "Sherwood Park, AB (Edmonton area)",
+   "work_mode": "onsite",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-11-26",
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier"
+   ],
+   "match_score": 50,
+   "ai_related": true,
+   "skills_tags": [
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Next.js",
+    "Azure",
+    "AI-assisted development"
+   ],
+   "why": "A React/TypeScript stack with required AI-assisted development and LLM features for insurance products. It wants a technical lead, so it is mainly a skills benchmark for the dev track.",
+   "eligibility_note": "6+ years of hands-on web development, based in Sherwood Park. Credit and criminal background checks.",
+   "url": "https://to.indeed.com/aazjl66hn8sg",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-precision-drilling-software-engineering-intern-rig-automation-summer-2027",
+   "title": "Software Engineering Intern, Rig Automation (Summer 2027)",
+   "employer": "Precision Drilling",
+   "region": "alberta",
+   "city": "Nisku, AB (Edmonton area)",
+   "work_mode": "onsite",
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-21",
+   "closing_date": "2027-01-10",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 56,
+   "ai_related": false,
+   "skills_tags": [
+    "JavaScript",
+    "Python",
+    "Java",
+    "real-time UI",
+    "QA testing",
+    "IIoT"
+   ],
+   "why": "A summer term that fits his study calendar and includes building real-time user interfaces and end-to-end QA testing, both on his CV.",
+   "eligibility_note": "Closes Jan 10, 2027; fixed start May 3, 2027. Needs a software engineering, computer science or equivalent program, so check that his MSc counts. Resume and transcript must be one PDF; no housing provided.",
+   "url": "https://to.indeed.com/aa87prqvwfl4",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-precision-drilling-data-developer-intern-alpha-technologies-summer-2027",
+   "title": "Data Developer Intern, Alpha Technologies (Summer 2027)",
+   "employer": "Precision Drilling",
+   "region": "alberta",
+   "city": "Calgary, AB",
+   "work_mode": "onsite",
+   "employment_type": "internship",
+   "seniority": "intern",
+   "role_family": "software_dev",
+   "salary_text": null,
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-21",
+   "closing_date": "2027-01-10",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "student_track"
+   ],
+   "match_score": 42,
+   "ai_related": false,
+   "skills_tags": [
+    "Python",
+    "SQL",
+    "ETL",
+    "data quality",
+    "dashboards"
+   ],
+   "why": "A Calgary summer internship with some dashboard and data-quality testing work. Mostly Python data pipelines, so a weaker match than the Nisku software post.",
+   "eligibility_note": "Closes Jan 10, 2027; fixed start May 5, 2027. Computer science or engineering program and Python with unit testing required. No housing provided.",
+   "url": "https://to.indeed.com/aamlj64fr2kj",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-california-innovations-graphic-designer-6-month-contract",
+   "title": "Graphic Designer (6-month contract)",
+   "employer": "California Innovations",
+   "region": "toronto",
+   "city": "North York, ON (hybrid)",
+   "work_mode": "hybrid",
+   "employment_type": "contract",
+   "seniority": "mid",
+   "role_family": "graphic_print",
+   "salary_text": "From $30.00 per hour, 25-35 h/week",
+   "salary_min_cad": 62400,
+   "salary_max_cad": null,
+   "posted_date": "2026-12-15",
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 46,
+   "ai_related": false,
+   "skills_tags": [
+    "packaging",
+    "Illustrator",
+    "Photoshop",
+    "print production"
+   ],
+   "why": "Packaging and print production uses his earlier graphic/print career, and the hours are below full time.",
+   "eligibility_note": "Hybrid in North York, so not workable from Regina.",
+   "url": "https://to.indeed.com/aa7jq6xtjr9p",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "toronto-hammond-manufacturing-digital-media-design-specialist",
+   "title": "Digital Media & Design Specialist",
+   "employer": "Hammond Manufacturing",
+   "region": "toronto",
+   "city": "Guelph, ON (hybrid)",
+   "work_mode": "hybrid",
+   "employment_type": "full-time",
+   "seniority": "junior-mid",
+   "role_family": "graphic_print",
+   "salary_text": "$50,000.00-$65,000.00 per year",
+   "salary_min_cad": 50000,
+   "salary_max_cad": 65000,
+   "posted_date": "2026-12-20",
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 46,
+   "ai_related": true,
+   "skills_tags": [
+    "Adobe CC",
+    "motion graphics",
+    "KeyShot",
+    "landing pages",
+    "HTML/CSS",
+    "AI creative tools"
+   ],
+   "why": "Mixes motion graphics, landing pages and web accessibility support, which touches his VFX, creative strategy and HTML/CSS background. It is a marketing generalist role below his level.",
+   "eligibility_note": "Three office days a week in Guelph; 3 years of graphic design and social media, and a driver's licence, are required.",
+   "url": "https://to.indeed.com/aac2f2pqzhj7",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "alberta-mad-monkey-canadian-sign-co-graphic-designer-apparel-decoration",
+   "title": "Graphic Designer, apparel decoration",
+   "employer": "Mad Monkey / Canadian Sign Co.",
+   "region": "alberta",
+   "city": "Calgary, AB",
+   "work_mode": "onsite",
+   "employment_type": "full-time",
+   "seniority": "mid-senior",
+   "role_family": "graphic_print",
+   "salary_text": "$25.00-$28.50 per hour",
+   "salary_min_cad": 52000,
+   "salary_max_cad": 59280,
+   "posted_date": "2026-12-08",
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [],
+   "match_score": 32,
+   "ai_related": false,
+   "skills_tags": [
+    "Illustrator",
+    "screen printing",
+    "embroidery",
+    "production files"
+   ],
+   "why": "Print production design touches his early career, but the post wants direct apparel-decoration experience and says general graphic design may not fit.",
+   "eligibility_note": "In person, full-time in Calgary; prior custom apparel or print-production experience required.",
+   "url": "https://to.indeed.com/aanwcp8qtcfl",
+   "source": "Indeed",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-nearsource-technologies-mobile-ux-ui-designer-ai-powered-product-experience",
+   "title": "Mobile UX/UI Designer (AI-Powered Product Experience)",
+   "employer": "NearSource Technologies",
+   "region": "regina",
+   "city": "Remote (Canada)",
+   "work_mode": "remote",
+   "employment_type": "contract",
+   "seniority": "mid",
+   "role_family": "ai_product_design",
+   "salary_text": "65 to 70 CAD hourly",
+   "salary_min_cad": 135200,
+   "salary_max_cad": 145600,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [
+    "ai_frontier",
+    "most_matched",
+    "remote_canada"
+   ],
+   "match_score": 80,
+   "ai_related": true,
+   "skills_tags": [
+    "mobile UI/UX",
+    "AI-powered product",
+    "4+ yrs",
+    "T4 contract"
+   ],
+   "why": "A remote-in-Canada contract designing an AI-powered mobile product. The 4+ years asked and the HCI degree both match his CV.",
+   "eligibility_note": "The page says posted 2 months ago and does not confirm it is still open, so check before applying. Hours are not stated; ask whether part-time is possible while studying.",
+   "url": "https://ixdf.org/jobs/mobile-ux-ui-designer-ai-powered-product-experience-remote-ipklqb",
+   "source": "IxDF job board",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-confidential-employer-hidden-on-ixdf-principal-designer-post-principal-product-desi",
+   "title": "Principal Product Designer, remote Canada",
+   "employer": "Confidential – employer hidden on IxDF, principal designer post",
+   "region": "regina",
+   "city": "Remote (Canada, select locations)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "principal",
+   "role_family": "ux_product_design",
+   "salary_text": "CAD $216,800 to $293,300 per year",
+   "salary_min_cad": 216800,
+   "salary_max_cad": 293300,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "unknown",
+   "categories": [
+    "remote_canada"
+   ],
+   "match_score": 50,
+   "ai_related": false,
+   "skills_tags": [
+    "principal",
+    "12+ yrs product design"
+   ],
+   "why": "Remote in Canada and useful as a senior pay benchmark, but it asks for 12+ years of product design against his 9 years across QA and UX.",
+   "eligibility_note": "12+ years required, full-time. Posted about a month ago; the page does not confirm it is still open.",
+   "url": "https://ixdf.org/jobs/principal-product-designer-remote-1rvonf",
+   "source": "IxDF job board",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
+     "event": "first_seen",
+     "note": "Daily scan"
+    }
+   ]
+  },
+  {
+   "id": "regina-distru-senior-ai-product-engineer",
+   "title": "Senior AI Product Engineer",
+   "employer": "Distru",
+   "region": "regina",
+   "city": "Remote (worldwide)",
+   "work_mode": "remote",
+   "employment_type": "full-time",
+   "seniority": "senior",
+   "role_family": "ai_engineering",
+   "salary_text": "$160,000–$250,000 per year (currency not stated)",
+   "salary_min_cad": null,
+   "salary_max_cad": null,
+   "posted_date": null,
+   "closing_date": null,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "times_seen": 1,
+   "status": "active",
+   "categories": [
+    "ai_frontier",
+    "remote_canada"
+   ],
+   "match_score": 44,
+   "ai_related": true,
+   "skills_tags": [
+    "React",
+    "TypeScript",
+    "LangGraph",
+    "MCP",
+    "multi-agent",
+    "GraphQL"
+   ],
+   "why": "React/TypeScript and agent work on a B2B ERP product, near his POS/procurement domain. The production multi-agent requirement is well beyond his CV today.",
+   "eligibility_note": "5+ years of full-stack development plus production multi-agent and MCP work required. Cannabis-industry software. The page shows no posting date.",
+   "url": "https://jobs.lever.co/distru/b7bb8662-3ede-4b41-bc98-b8ca5678f8d3",
+   "source": "Lever (Distru)",
+   "verified": "page-fetched",
+   "history": [
+    {
+     "date": "2026-12-21",
      "event": "first_seen",
      "note": "Daily scan"
     }
